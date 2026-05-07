@@ -1,0 +1,22 @@
+[
+  {"id": "UZB-1", "number": 1, "countryCode": "UZB", "playerName": "Escudo"},
+  {"id": "UZB-2", "number": 2, "countryCode": "UZB", "playerName": "Utkir Yusupov"},
+  {"id": "UZB-3", "number": 3, "countryCode": "UZB", "playerName": "Farrukh Sayfiev"},
+  {"id": "UZB-4", "number": 4, "countryCode": "UZB", "playerName": "Sherzod Nasrullaev"},
+  {"id": "UZB-5", "number": 5, "countryCode": "UZB", "playerName": "Umar Eshmurodov"},
+  {"id": "UZB-6", "number": 6, "countryCode": "UZB", "playerName": "Husniddin Aliqulov"},
+  {"id": "UZB-7", "number": 7, "countryCode": "UZB", "playerName": "Rustam Ashurmatov"},
+  {"id": "UZB-8", "number": 8, "countryCode": "UZB", "playerName": "Khojiakbar Alijonov"},
+  {"id": "UZB-9", "number": 9, "countryCode": "UZB", "playerName": "Abdukodir Khusanov"},
+  {"id": "UZB-10", "number": 10, "countryCode": "UZB", "playerName": "Odiljon Hamrobekov"},
+  {"id": "UZB-11", "number": 11, "countryCode": "UZB", "playerName": "Otabek Shukurov"},
+  {"id": "UZB-12", "number": 12, "countryCode": "UZB", "playerName": "Jamshid Iskanderov"},
+  {"id": "UZB-13", "number": 13, "countryCode": "UZB", "playerName": "Jogadores Perfilados"},
+  {"id": "UZB-14", "number": 14, "countryCode": "UZB", "playerName": "Azizbek Turgunboev"},
+  {"id": "UZB-15", "number": 15, "countryCode": "UZB", "playerName": "Khojimat Erkinov"},
+  {"id": "UZB-16", "number": 16, "countryCode": "UZB", "playerName": "Eldor Shomurodov"},
+  {"id": "UZB-17", "number": 17, "countryCode": "UZB", "playerName": "Oston Urunov"},
+  {"id": "UZB-18", "number": 18, "countryCode": "UZB", "playerName": "Jaloliddin Masharipov"},
+  {"id": "UZB-19", "number": 19, "countryCode": "UZB", "playerName": "Igor Sergeev"},
+  {"id": "UZB-20", "number": 20, "countryCode": "UZB", "playerName": "Abbosbek Fayzullaev"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "URU-1", "number": 1, "countryCode": "URU", "playerName": "Escudo"},
+  {"id": "URU-2", "number": 2, "countryCode": "URU", "playerName": "Sergio Rochet"},
+  {"id": "URU-3", "number": 3, "countryCode": "URU", "playerName": "Santiago Mele"},
+  {"id": "URU-4", "number": 4, "countryCode": "URU", "playerName": "Ronald Araújo"},
+  {"id": "URU-5", "number": 5, "countryCode": "URU", "playerName": "José María Giménez"},
+  {"id": "URU-6", "number": 6, "countryCode": "URU", "playerName": "Sebastián Cáceres"},
+  {"id": "URU-7", "number": 7, "countryCode": "URU", "playerName": "Mathías Olivera"},
+  {"id": "URU-8", "number": 8, "countryCode": "URU", "playerName": "Guillermo Varela"},
+  {"id": "URU-9", "number": 9, "countryCode": "URU", "playerName": "Nahitan Nández"},
+  {"id": "URU-10", "number": 10, "countryCode": "URU", "playerName": "Federico Valverde"},
+  {"id": "URU-11", "number": 11, "countryCode": "URU", "playerName": "Giorgian de Arrascaeta"},
+  {"id": "URU-12", "number": 12, "countryCode": "URU", "playerName": "Rodrigo Bentancur"},
+  {"id": "URU-13", "number": 13, "countryCode": "URU", "playerName": "Jogadores Perfilados"},
+  {"id": "URU-14", "number": 14, "countryCode": "URU", "playerName": "Manuel Ugarte"},
+  {"id": "URU-15", "number": 15, "countryCode": "URU", "playerName": "Nicolás de la Cruz"},
+  {"id": "URU-16", "number": 16, "countryCode": "URU", "playerName": "Maxi Araújo"},
+  {"id": "URU-17", "number": 17, "countryCode": "URU", "playerName": "Darwin Núñez"},
+  {"id": "URU-18", "number": 18, "countryCode": "URU", "playerName": "Federico Viñas"},
+  {"id": "URU-19", "number": 19, "countryCode": "URU", "playerName": "Rodrigo Aguirre"},
+  {"id": "URU-20", "number": 20, "countryCode": "URU", "playerName": "Facundo Pellistri"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "CAN-1", "number": 1, "countryCode": "CAN", "playerName": "Escudo"},
+  {"id": "CAN-2", "number": 2, "countryCode": "CAN", "playerName": "Dayne St. Clair"},
+  {"id": "CAN-3", "number": 3, "countryCode": "CAN", "playerName": "Alphonso Davies"},
+  {"id": "CAN-4", "number": 4, "countryCode": "CAN", "playerName": "Alistair Johnston"},
+  {"id": "CAN-5", "number": 5, "countryCode": "CAN", "playerName": "Samuel Adekugbe"},
+  {"id": "CAN-6", "number": 6, "countryCode": "CAN", "playerName": "Richie Laryea"},
+  {"id": "CAN-7", "number": 7, "countryCode": "CAN", "playerName": "Derek Cornelius"},
+  {"id": "CAN-8", "number": 8, "countryCode": "CAN", "playerName": "Moïse Bombito"},
+  {"id": "CAN-9", "number": 9, "countryCode": "CAN", "playerName": "Kamal Miller"},
+  {"id": "CAN-10", "number": 10, "countryCode": "CAN", "playerName": "Stephen Eustáquio"},
+  {"id": "CAN-11", "number": 11, "countryCode": "CAN", "playerName": "Ismaël Koné"},
+  {"id": "CAN-12", "number": 12, "countryCode": "CAN", "playerName": "Jonathan Osorio"},
+  {"id": "CAN-13", "number": 13, "countryCode": "CAN", "playerName": "Jogadores Perfilados"},
+  {"id": "CAN-14", "number": 14, "countryCode": "CAN", "playerName": "Jacob Shaffelburg"},
+  {"id": "CAN-15", "number": 15, "countryCode": "CAN", "playerName": "Mathieu Choinière"},
+  {"id": "CAN-16", "number": 16, "countryCode": "CAN", "playerName": "Niko Sigur"},
+  {"id": "CAN-17", "number": 17, "countryCode": "CAN", "playerName": "Tajon Buchanan"},
+  {"id": "CAN-18", "number": 18, "countryCode": "CAN", "playerName": "Liam Millar"},
+  {"id": "CAN-19", "number": 19, "countryCode": "CAN", "playerName": "Cyle Larin"},
+  {"id": "CAN-20", "number": 20, "countryCode": "CAN", "playerName": "Jonathan David"}
+]

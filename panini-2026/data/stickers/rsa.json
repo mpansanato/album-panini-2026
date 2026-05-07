@@ -1,0 +1,22 @@
+[
+  {"id": "RSA-1", "number": 1, "countryCode": "RSA", "playerName": "Escudo"},
+  {"id": "RSA-2", "number": 2, "countryCode": "RSA", "playerName": "Ronwen Williams"},
+  {"id": "RSA-3", "number": 3, "countryCode": "RSA", "playerName": "Sipho Chaine"},
+  {"id": "RSA-4", "number": 4, "countryCode": "RSA", "playerName": "Aubrey Modiba"},
+  {"id": "RSA-5", "number": 5, "countryCode": "RSA", "playerName": "Samukele Kabini"},
+  {"id": "RSA-6", "number": 6, "countryCode": "RSA", "playerName": "Mbekezeli Mbokazi"},
+  {"id": "RSA-7", "number": 7, "countryCode": "RSA", "playerName": "Khulumani Ndamane"},
+  {"id": "RSA-8", "number": 8, "countryCode": "RSA", "playerName": "Siyabonga Ngezana"},
+  {"id": "RSA-9", "number": 9, "countryCode": "RSA", "playerName": "Khuliso Mudau"},
+  {"id": "RSA-10", "number": 10, "countryCode": "RSA", "playerName": "Nkosinathi Sibisi"},
+  {"id": "RSA-11", "number": 11, "countryCode": "RSA", "playerName": "Teboho Mokoena"},
+  {"id": "RSA-12", "number": 12, "countryCode": "RSA", "playerName": "Thalente Mbatha"},
+  {"id": "RSA-13", "number": 13, "countryCode": "RSA", "playerName": "Jogadores Perfilados"},
+  {"id": "RSA-14", "number": 14, "countryCode": "RSA", "playerName": "Bathusi Aubaas"},
+  {"id": "RSA-15", "number": 15, "countryCode": "RSA", "playerName": "Yaya Sithole"},
+  {"id": "RSA-16", "number": 16, "countryCode": "RSA", "playerName": "Sipho Mbule"},
+  {"id": "RSA-17", "number": 17, "countryCode": "RSA", "playerName": "Lyle Foster"},
+  {"id": "RSA-18", "number": 18, "countryCode": "RSA", "playerName": "Iqraam Rayners"},
+  {"id": "RSA-19", "number": 19, "countryCode": "RSA", "playerName": "Mohau Nkota"},
+  {"id": "RSA-20", "number": 20, "countryCode": "RSA", "playerName": "Oswin Appollis"}
+]

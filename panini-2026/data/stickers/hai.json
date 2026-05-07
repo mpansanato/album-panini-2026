@@ -1,0 +1,22 @@
+[
+  {"id": "HAI-1", "number": 1, "countryCode": "HAI", "playerName": "Escudo"},
+  {"id": "HAI-2", "number": 2, "countryCode": "HAI", "playerName": "Johny Placide"},
+  {"id": "HAI-3", "number": 3, "countryCode": "HAI", "playerName": "Carlens Arcus"},
+  {"id": "HAI-4", "number": 4, "countryCode": "HAI", "playerName": "Martin Expérience"},
+  {"id": "HAI-5", "number": 5, "countryCode": "HAI", "playerName": "Jean-Kévin Duverne"},
+  {"id": "HAI-6", "number": 6, "countryCode": "HAI", "playerName": "Ricardo Adé"},
+  {"id": "HAI-7", "number": 7, "countryCode": "HAI", "playerName": "Duke Lacroix"},
+  {"id": "HAI-8", "number": 8, "countryCode": "HAI", "playerName": "Garven Metusala"},
+  {"id": "HAI-9", "number": 9, "countryCode": "HAI", "playerName": "Hannes Delcroix"},
+  {"id": "HAI-10", "number": 10, "countryCode": "HAI", "playerName": "Leverton Pierre"},
+  {"id": "HAI-11", "number": 11, "countryCode": "HAI", "playerName": "Danley Jean Jacques"},
+  {"id": "HAI-12", "number": 12, "countryCode": "HAI", "playerName": "Jean-Ricner Bellegarde"},
+  {"id": "HAI-13", "number": 13, "countryCode": "HAI", "playerName": "Jogadores Perfilados"},
+  {"id": "HAI-14", "number": 14, "countryCode": "HAI", "playerName": "Christopher Attys"},
+  {"id": "HAI-15", "number": 15, "countryCode": "HAI", "playerName": "Derrick Etienne Jr."},
+  {"id": "HAI-16", "number": 16, "countryCode": "HAI", "playerName": "Josué Casimir"},
+  {"id": "HAI-17", "number": 17, "countryCode": "HAI", "playerName": "Ruben Providence"},
+  {"id": "HAI-18", "number": 18, "countryCode": "HAI", "playerName": "Duckens Nazon"},
+  {"id": "HAI-19", "number": 19, "countryCode": "HAI", "playerName": "Louicius Deedson"},
+  {"id": "HAI-20", "number": 20, "countryCode": "HAI", "playerName": "Frantzdy Pierrot"}
+]

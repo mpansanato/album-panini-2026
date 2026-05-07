@@ -1,0 +1,22 @@
+[
+  {"id": "AUT-1", "number": 1, "countryCode": "AUT", "playerName": "Escudo"},
+  {"id": "AUT-2", "number": 2, "countryCode": "AUT", "playerName": "Alexander Schlager"},
+  {"id": "AUT-3", "number": 3, "countryCode": "AUT", "playerName": "Patrick Pentz"},
+  {"id": "AUT-4", "number": 4, "countryCode": "AUT", "playerName": "David Alaba"},
+  {"id": "AUT-5", "number": 5, "countryCode": "AUT", "playerName": "Kevin Danso"},
+  {"id": "AUT-6", "number": 6, "countryCode": "AUT", "playerName": "Philipp Lienhart"},
+  {"id": "AUT-7", "number": 7, "countryCode": "AUT", "playerName": "Stefan Posch"},
+  {"id": "AUT-8", "number": 8, "countryCode": "AUT", "playerName": "Phillipp Mwene"},
+  {"id": "AUT-9", "number": 9, "countryCode": "AUT", "playerName": "Alexander Prass"},
+  {"id": "AUT-10", "number": 10, "countryCode": "AUT", "playerName": "Xaver Schlager"},
+  {"id": "AUT-11", "number": 11, "countryCode": "AUT", "playerName": "Marcel Sabitzer"},
+  {"id": "AUT-12", "number": 12, "countryCode": "AUT", "playerName": "Konrad Laimer"},
+  {"id": "AUT-13", "number": 13, "countryCode": "AUT", "playerName": "Jogadores Perfilados"},
+  {"id": "AUT-14", "number": 14, "countryCode": "AUT", "playerName": "Florian Grillitsch"},
+  {"id": "AUT-15", "number": 15, "countryCode": "AUT", "playerName": "Nicolas Seiwald"},
+  {"id": "AUT-16", "number": 16, "countryCode": "AUT", "playerName": "Romano Schmid"},
+  {"id": "AUT-17", "number": 17, "countryCode": "AUT", "playerName": "Patrick Wimmer"},
+  {"id": "AUT-18", "number": 18, "countryCode": "AUT", "playerName": "Christoph Baumgartner"},
+  {"id": "AUT-19", "number": 19, "countryCode": "AUT", "playerName": "Michael Gregoritsch"},
+  {"id": "AUT-20", "number": 20, "countryCode": "AUT", "playerName": "Marko Arnautović"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "GHA-1", "number": 1, "countryCode": "GHA", "playerName": "Escudo"},
+  {"id": "GHA-2", "number": 2, "countryCode": "GHA", "playerName": "Lawrence Ati Zigi"},
+  {"id": "GHA-3", "number": 3, "countryCode": "GHA", "playerName": "Tariq Lamptey"},
+  {"id": "GHA-4", "number": 4, "countryCode": "GHA", "playerName": "Mohammed Salisu"},
+  {"id": "GHA-5", "number": 5, "countryCode": "GHA", "playerName": "Alidu Seidu"},
+  {"id": "GHA-6", "number": 6, "countryCode": "GHA", "playerName": "Alexander Djiku"},
+  {"id": "GHA-7", "number": 7, "countryCode": "GHA", "playerName": "Gideon Mensah"},
+  {"id": "GHA-8", "number": 8, "countryCode": "GHA", "playerName": "Caleb Yirenkyi"},
+  {"id": "GHA-9", "number": 9, "countryCode": "GHA", "playerName": "Abdul Issahaku Fatawu"},
+  {"id": "GHA-10", "number": 10, "countryCode": "GHA", "playerName": "Thomas Partey"},
+  {"id": "GHA-11", "number": 11, "countryCode": "GHA", "playerName": "Salis Abdul Samed"},
+  {"id": "GHA-12", "number": 12, "countryCode": "GHA", "playerName": "Kamaldeen Sulemana"},
+  {"id": "GHA-13", "number": 13, "countryCode": "GHA", "playerName": "Jogadores Perfilados"},
+  {"id": "GHA-14", "number": 14, "countryCode": "GHA", "playerName": "Mohammed Kudus"},
+  {"id": "GHA-15", "number": 15, "countryCode": "GHA", "playerName": "Iñaki Williams"},
+  {"id": "GHA-16", "number": 16, "countryCode": "GHA", "playerName": "Jordan Ayew"},
+  {"id": "GHA-17", "number": 17, "countryCode": "GHA", "playerName": "André Ayew"},
+  {"id": "GHA-18", "number": 18, "countryCode": "GHA", "playerName": "Joseph Paintsil"},
+  {"id": "GHA-19", "number": 19, "countryCode": "GHA", "playerName": "Osman Bukari"},
+  {"id": "GHA-20", "number": 20, "countryCode": "GHA", "playerName": "Antoine Semenyo"}
+]

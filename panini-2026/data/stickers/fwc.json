@@ -1,0 +1,21 @@
+[
+  {"id": "FWC-1", "number": 1, "countryCode": "FWC", "playerName": "Emblema Oficial (Parte 1)"},
+  {"id": "FWC-2", "number": 2, "countryCode": "FWC", "playerName": "Emblema Oficial (Parte 2)"},
+  {"id": "FWC-3", "number": 3, "countryCode": "FWC", "playerName": "Mascotes Oficiais"},
+  {"id": "FWC-4", "number": 4, "countryCode": "FWC", "playerName": "Slogan Oficial"},
+  {"id": "FWC-5", "number": 5, "countryCode": "FWC", "playerName": "Bola Oficial"},
+  {"id": "FWC-6", "number": 6, "countryCode": "FWC", "playerName": "Emblema do país-sede (Canadá)"},
+  {"id": "FWC-7", "number": 7, "countryCode": "FWC", "playerName": "Emblema do país-sede (México)"},
+  {"id": "FWC-8", "number": 8, "countryCode": "FWC", "playerName": "Emblema do país-sede (Estados Unidos)"},
+  {"id": "FWC-9", "number": 9, "countryCode": "FWC", "playerName": "FIFA World Cup Italy 1934"},
+  {"id": "FWC-10", "number": 10, "countryCode": "FWC", "playerName": "FIFA World Cup Brazil 1950"},
+  {"id": "FWC-11", "number": 11, "countryCode": "FWC", "playerName": "FIFA World Cup Switzerland 1954"},
+  {"id": "FWC-12", "number": 12, "countryCode": "FWC", "playerName": "FIFA World Cup Chile 1962"},
+  {"id": "FWC-13", "number": 13, "countryCode": "FWC", "playerName": "FIFA World Cup Germany 1974"},
+  {"id": "FWC-14", "number": 14, "countryCode": "FWC", "playerName": "FIFA World Cup Mexico 1986"},
+  {"id": "FWC-15", "number": 15, "countryCode": "FWC", "playerName": "FIFA World Cup USA 1994"},
+  {"id": "FWC-16", "number": 16, "countryCode": "FWC", "playerName": "FIFA World Cup Korea/Japan 2002"},
+  {"id": "FWC-17", "number": 17, "countryCode": "FWC", "playerName": "FIFA World Cup Germany 2006"},
+  {"id": "FWC-18", "number": 18, "countryCode": "FWC", "playerName": "FIFA World Cup Brazil 2014"},
+  {"id": "FWC-19", "number": 19, "countryCode": "FWC", "playerName": "FIFA World Cup Qatar 2022"}
+]

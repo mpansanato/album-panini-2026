@@ -1,0 +1,22 @@
+[
+  {"id": "ESP-1", "number": 1, "countryCode": "ESP", "playerName": "Escudo"},
+  {"id": "ESP-2", "number": 2, "countryCode": "ESP", "playerName": "Unai Simón"},
+  {"id": "ESP-3", "number": 3, "countryCode": "ESP", "playerName": "Robin Le Normand"},
+  {"id": "ESP-4", "number": 4, "countryCode": "ESP", "playerName": "Aymeric Laporte"},
+  {"id": "ESP-5", "number": 5, "countryCode": "ESP", "playerName": "Dean Huijsen"},
+  {"id": "ESP-6", "number": 6, "countryCode": "ESP", "playerName": "Pedro Porro"},
+  {"id": "ESP-7", "number": 7, "countryCode": "ESP", "playerName": "Dani Carvajal"},
+  {"id": "ESP-8", "number": 8, "countryCode": "ESP", "playerName": "Marc Cucurella"},
+  {"id": "ESP-9", "number": 9, "countryCode": "ESP", "playerName": "Martín Zubimendi"},
+  {"id": "ESP-10", "number": 10, "countryCode": "ESP", "playerName": "Rodri"},
+  {"id": "ESP-11", "number": 11, "countryCode": "ESP", "playerName": "Pedri"},
+  {"id": "ESP-12", "number": 12, "countryCode": "ESP", "playerName": "Fabián Ruiz"},
+  {"id": "ESP-13", "number": 13, "countryCode": "ESP", "playerName": "Jogadores Perfilados"},
+  {"id": "ESP-14", "number": 14, "countryCode": "ESP", "playerName": "Mikel Merino"},
+  {"id": "ESP-15", "number": 15, "countryCode": "ESP", "playerName": "Lamine Yamal"},
+  {"id": "ESP-16", "number": 16, "countryCode": "ESP", "playerName": "Dani Olmo"},
+  {"id": "ESP-17", "number": 17, "countryCode": "ESP", "playerName": "Nico Williams"},
+  {"id": "ESP-18", "number": 18, "countryCode": "ESP", "playerName": "Ferran Torres"},
+  {"id": "ESP-19", "number": 19, "countryCode": "ESP", "playerName": "Álvaro Morata"},
+  {"id": "ESP-20", "number": 20, "countryCode": "ESP", "playerName": "Mikel Oyarzabal"}
+]

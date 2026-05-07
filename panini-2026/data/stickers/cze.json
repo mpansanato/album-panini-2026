@@ -1,0 +1,22 @@
+[
+  {"id": "CZE-1", "number": 1, "countryCode": "CZE", "playerName": "Escudo"},
+  {"id": "CZE-2", "number": 2, "countryCode": "CZE", "playerName": "Matěj Kovář"},
+  {"id": "CZE-3", "number": 3, "countryCode": "CZE", "playerName": "Jindřich Staněk"},
+  {"id": "CZE-4", "number": 4, "countryCode": "CZE", "playerName": "Ladislav Krejčí"},
+  {"id": "CZE-5", "number": 5, "countryCode": "CZE", "playerName": "Vladimír Coufal"},
+  {"id": "CZE-6", "number": 6, "countryCode": "CZE", "playerName": "Jaroslav Zelený"},
+  {"id": "CZE-7", "number": 7, "countryCode": "CZE", "playerName": "Tomáš Holeš"},
+  {"id": "CZE-8", "number": 8, "countryCode": "CZE", "playerName": "David Zima"},
+  {"id": "CZE-9", "number": 9, "countryCode": "CZE", "playerName": "Michal Sadílek"},
+  {"id": "CZE-10", "number": 10, "countryCode": "CZE", "playerName": "Lukáš Provod"},
+  {"id": "CZE-11", "number": 11, "countryCode": "CZE", "playerName": "Lukáš Červ"},
+  {"id": "CZE-12", "number": 12, "countryCode": "CZE", "playerName": "Tomáš Souček"},
+  {"id": "CZE-13", "number": 13, "countryCode": "CZE", "playerName": "Jogadores Perfilados"},
+  {"id": "CZE-14", "number": 14, "countryCode": "CZE", "playerName": "Pavel Šulc"},
+  {"id": "CZE-15", "number": 15, "countryCode": "CZE", "playerName": "Matěj Vydra"},
+  {"id": "CZE-16", "number": 16, "countryCode": "CZE", "playerName": "Vasil Kušej"},
+  {"id": "CZE-17", "number": 17, "countryCode": "CZE", "playerName": "Tomáš Chorý"},
+  {"id": "CZE-18", "number": 18, "countryCode": "CZE", "playerName": "Václav Černý"},
+  {"id": "CZE-19", "number": 19, "countryCode": "CZE", "playerName": "Adam Hložek"},
+  {"id": "CZE-20", "number": 20, "countryCode": "CZE", "playerName": "Patrik Schick"}
+]

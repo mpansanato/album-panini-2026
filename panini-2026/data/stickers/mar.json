@@ -1,0 +1,22 @@
+[
+  {"id": "MAR-1", "number": 1, "countryCode": "MAR", "playerName": "Escudo"},
+  {"id": "MAR-2", "number": 2, "countryCode": "MAR", "playerName": "Yassine Bounou"},
+  {"id": "MAR-3", "number": 3, "countryCode": "MAR", "playerName": "Munir El Kajoui"},
+  {"id": "MAR-4", "number": 4, "countryCode": "MAR", "playerName": "Achraf Hakimi"},
+  {"id": "MAR-5", "number": 5, "countryCode": "MAR", "playerName": "Noussair Mazraoui"},
+  {"id": "MAR-6", "number": 6, "countryCode": "MAR", "playerName": "Nayef Aguerd"},
+  {"id": "MAR-7", "number": 7, "countryCode": "MAR", "playerName": "Romain Saïss"},
+  {"id": "MAR-8", "number": 8, "countryCode": "MAR", "playerName": "Jawad El Yamiq"},
+  {"id": "MAR-9", "number": 9, "countryCode": "MAR", "playerName": "Adam Masina"},
+  {"id": "MAR-10", "number": 10, "countryCode": "MAR", "playerName": "Sofyan Amrabat"},
+  {"id": "MAR-11", "number": 11, "countryCode": "MAR", "playerName": "Azzedine Ounahi"},
+  {"id": "MAR-12", "number": 12, "countryCode": "MAR", "playerName": "Eliesse Ben Seghir"},
+  {"id": "MAR-13", "number": 13, "countryCode": "MAR", "playerName": "Jogadores Perfilados"},
+  {"id": "MAR-14", "number": 14, "countryCode": "MAR", "playerName": "Bilal El Khannouss"},
+  {"id": "MAR-15", "number": 15, "countryCode": "MAR", "playerName": "Ismael Saibari"},
+  {"id": "MAR-16", "number": 16, "countryCode": "MAR", "playerName": "Youssef En-Nesyri"},
+  {"id": "MAR-17", "number": 17, "countryCode": "MAR", "playerName": "Abde Ezzalzouli"},
+  {"id": "MAR-18", "number": 18, "countryCode": "MAR", "playerName": "Soufiane Rahimi"},
+  {"id": "MAR-19", "number": 19, "countryCode": "MAR", "playerName": "Brahim Díaz"},
+  {"id": "MAR-20", "number": 20, "countryCode": "MAR", "playerName": "Ayoub El Kaabi"}
+]

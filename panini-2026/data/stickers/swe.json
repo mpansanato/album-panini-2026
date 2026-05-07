@@ -1,0 +1,22 @@
+[
+  {"id": "SWE-1", "number": 1, "countryCode": "SWE", "playerName": "Escudo"},
+  {"id": "SWE-2", "number": 2, "countryCode": "SWE", "playerName": "Viktor Johansson"},
+  {"id": "SWE-3", "number": 3, "countryCode": "SWE", "playerName": "Isak Hien"},
+  {"id": "SWE-4", "number": 4, "countryCode": "SWE", "playerName": "Gabriel Gudmundsson"},
+  {"id": "SWE-5", "number": 5, "countryCode": "SWE", "playerName": "Emil Holm"},
+  {"id": "SWE-6", "number": 6, "countryCode": "SWE", "playerName": "Victor Nilsson Lindelöf"},
+  {"id": "SWE-7", "number": 7, "countryCode": "SWE", "playerName": "Gustaf Lagerbielke"},
+  {"id": "SWE-8", "number": 8, "countryCode": "SWE", "playerName": "Lucas Bergvall"},
+  {"id": "SWE-9", "number": 9, "countryCode": "SWE", "playerName": "Hugo Larsson"},
+  {"id": "SWE-10", "number": 10, "countryCode": "SWE", "playerName": "Jesper Karlström"},
+  {"id": "SWE-11", "number": 11, "countryCode": "SWE", "playerName": "Yasin Ayari"},
+  {"id": "SWE-12", "number": 12, "countryCode": "SWE", "playerName": "Mattias Svanberg"},
+  {"id": "SWE-13", "number": 13, "countryCode": "SWE", "playerName": "Jogadores Perfilados"},
+  {"id": "SWE-14", "number": 14, "countryCode": "SWE", "playerName": "Daniel Svensson"},
+  {"id": "SWE-15", "number": 15, "countryCode": "SWE", "playerName": "Ken Sema"},
+  {"id": "SWE-16", "number": 16, "countryCode": "SWE", "playerName": "Roony Bardghji"},
+  {"id": "SWE-17", "number": 17, "countryCode": "SWE", "playerName": "Dejan Kulusevski"},
+  {"id": "SWE-18", "number": 18, "countryCode": "SWE", "playerName": "Anthony Elanga"},
+  {"id": "SWE-19", "number": 19, "countryCode": "SWE", "playerName": "Alexander Isak"},
+  {"id": "SWE-20", "number": 20, "countryCode": "SWE", "playerName": "Viktor Gyökeres"}
+]

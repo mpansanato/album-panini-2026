@@ -1,0 +1,22 @@
+[
+  {"id": "FRA-1", "number": 1, "countryCode": "FRA", "playerName": "Escudo"},
+  {"id": "FRA-2", "number": 2, "countryCode": "FRA", "playerName": "Mike Maignan"},
+  {"id": "FRA-3", "number": 3, "countryCode": "FRA", "playerName": "Théo Hernández"},
+  {"id": "FRA-4", "number": 4, "countryCode": "FRA", "playerName": "William Saliba"},
+  {"id": "FRA-5", "number": 5, "countryCode": "FRA", "playerName": "Jules Koundé"},
+  {"id": "FRA-6", "number": 6, "countryCode": "FRA", "playerName": "Ibrahima Konaté"},
+  {"id": "FRA-7", "number": 7, "countryCode": "FRA", "playerName": "Dayot Upamecano"},
+  {"id": "FRA-8", "number": 8, "countryCode": "FRA", "playerName": "Lucas Digne"},
+  {"id": "FRA-9", "number": 9, "countryCode": "FRA", "playerName": "Aurélien Tchouaméni"},
+  {"id": "FRA-10", "number": 10, "countryCode": "FRA", "playerName": "Eduardo Camavinga"},
+  {"id": "FRA-11", "number": 11, "countryCode": "FRA", "playerName": "Manu Koné"},
+  {"id": "FRA-12", "number": 12, "countryCode": "FRA", "playerName": "Adrien Rabiot"},
+  {"id": "FRA-13", "number": 13, "countryCode": "FRA", "playerName": "Jogadores Perfilados"},
+  {"id": "FRA-14", "number": 14, "countryCode": "FRA", "playerName": "Michael Olise"},
+  {"id": "FRA-15", "number": 15, "countryCode": "FRA", "playerName": "Ousmane Dembélé"},
+  {"id": "FRA-16", "number": 16, "countryCode": "FRA", "playerName": "Bradley Barcola"},
+  {"id": "FRA-17", "number": 17, "countryCode": "FRA", "playerName": "Désiré Doué"},
+  {"id": "FRA-18", "number": 18, "countryCode": "FRA", "playerName": "Kingsley Coman"},
+  {"id": "FRA-19", "number": 19, "countryCode": "FRA", "playerName": "Hugo Ekitiké"},
+  {"id": "FRA-20", "number": 20, "countryCode": "FRA", "playerName": "Kylian Mbappé"}
+]

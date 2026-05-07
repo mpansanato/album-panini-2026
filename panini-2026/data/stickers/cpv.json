@@ -1,0 +1,22 @@
+[
+  {"id": "CPV-1", "number": 1, "countryCode": "CPV", "playerName": "Escudo"},
+  {"id": "CPV-2", "number": 2, "countryCode": "CPV", "playerName": "Vozinha"},
+  {"id": "CPV-3", "number": 3, "countryCode": "CPV", "playerName": "Logan Costa"},
+  {"id": "CPV-4", "number": 4, "countryCode": "CPV", "playerName": "Pico"},
+  {"id": "CPV-5", "number": 5, "countryCode": "CPV", "playerName": "Diney"},
+  {"id": "CPV-6", "number": 6, "countryCode": "CPV", "playerName": "Steven Moreira"},
+  {"id": "CPV-7", "number": 7, "countryCode": "CPV", "playerName": "Wagner Pina"},
+  {"id": "CPV-8", "number": 8, "countryCode": "CPV", "playerName": "João Paulo"},
+  {"id": "CPV-9", "number": 9, "countryCode": "CPV", "playerName": "Yannick Semedo"},
+  {"id": "CPV-10", "number": 10, "countryCode": "CPV", "playerName": "Kevin Pina"},
+  {"id": "CPV-11", "number": 11, "countryCode": "CPV", "playerName": "Patrick Andrade"},
+  {"id": "CPV-12", "number": 12, "countryCode": "CPV", "playerName": "Jamiro Monteiro"},
+  {"id": "CPV-13", "number": 13, "countryCode": "CPV", "playerName": "Jogadores Perfilados"},
+  {"id": "CPV-14", "number": 14, "countryCode": "CPV", "playerName": "Deroy Duarte"},
+  {"id": "CPV-15", "number": 15, "countryCode": "CPV", "playerName": "Garry Rodrigues"},
+  {"id": "CPV-16", "number": 16, "countryCode": "CPV", "playerName": "Jovane Cabral"},
+  {"id": "CPV-17", "number": 17, "countryCode": "CPV", "playerName": "Ryan Mendes"},
+  {"id": "CPV-18", "number": 18, "countryCode": "CPV", "playerName": "Dailon Livramento"},
+  {"id": "CPV-19", "number": 19, "countryCode": "CPV", "playerName": "Willy Semedo"},
+  {"id": "CPV-20", "number": 20, "countryCode": "CPV", "playerName": "Bebé"}
+]

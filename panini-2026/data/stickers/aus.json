@@ -1,0 +1,22 @@
+[
+  {"id": "AUS-1", "number": 1, "countryCode": "AUS", "playerName": "Escudo"},
+  {"id": "AUS-2", "number": 2, "countryCode": "AUS", "playerName": "Mathew Ryan"},
+  {"id": "AUS-3", "number": 3, "countryCode": "AUS", "playerName": "Joe Gauci"},
+  {"id": "AUS-4", "number": 4, "countryCode": "AUS", "playerName": "Harry Souttar"},
+  {"id": "AUS-5", "number": 5, "countryCode": "AUS", "playerName": "Alessandro Circati"},
+  {"id": "AUS-6", "number": 6, "countryCode": "AUS", "playerName": "Jordan Bos"},
+  {"id": "AUS-7", "number": 7, "countryCode": "AUS", "playerName": "Aziz Behich"},
+  {"id": "AUS-8", "number": 8, "countryCode": "AUS", "playerName": "Cameron Burgess"},
+  {"id": "AUS-9", "number": 9, "countryCode": "AUS", "playerName": "Lewis Miller"},
+  {"id": "AUS-10", "number": 10, "countryCode": "AUS", "playerName": "Milos Degenek"},
+  {"id": "AUS-11", "number": 11, "countryCode": "AUS", "playerName": "Jackson Irvine"},
+  {"id": "AUS-12", "number": 12, "countryCode": "AUS", "playerName": "Riley McGree"},
+  {"id": "AUS-13", "number": 13, "countryCode": "AUS", "playerName": "Jogadores Perfilados"},
+  {"id": "AUS-14", "number": 14, "countryCode": "AUS", "playerName": "Aiden O'Neill"},
+  {"id": "AUS-15", "number": 15, "countryCode": "AUS", "playerName": "Connor Metcalfe"},
+  {"id": "AUS-16", "number": 16, "countryCode": "AUS", "playerName": "Patrick Yazbek"},
+  {"id": "AUS-17", "number": 17, "countryCode": "AUS", "playerName": "Craig Goodwin"},
+  {"id": "AUS-18", "number": 18, "countryCode": "AUS", "playerName": "Kusini Yengi"},
+  {"id": "AUS-19", "number": 19, "countryCode": "AUS", "playerName": "Nestory Irankunda"},
+  {"id": "AUS-20", "number": 20, "countryCode": "AUS", "playerName": "Mohamed Touré"}
+]

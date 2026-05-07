@@ -1,0 +1,22 @@
+[
+  {"id": "NOR-1", "number": 1, "countryCode": "NOR", "playerName": "Escudo"},
+  {"id": "NOR-2", "number": 2, "countryCode": "NOR", "playerName": "Ørjan Nyland"},
+  {"id": "NOR-3", "number": 3, "countryCode": "NOR", "playerName": "Julian Ryerson"},
+  {"id": "NOR-4", "number": 4, "countryCode": "NOR", "playerName": "Leo Østigård"},
+  {"id": "NOR-5", "number": 5, "countryCode": "NOR", "playerName": "Kristoffer Vassbakk Ajer"},
+  {"id": "NOR-6", "number": 6, "countryCode": "NOR", "playerName": "Marcus Holmgren Pedersen"},
+  {"id": "NOR-7", "number": 7, "countryCode": "NOR", "playerName": "David Møller Wolfe"},
+  {"id": "NOR-8", "number": 8, "countryCode": "NOR", "playerName": "Torbjørn Heggem"},
+  {"id": "NOR-9", "number": 9, "countryCode": "NOR", "playerName": "Morten Thorsby"},
+  {"id": "NOR-10", "number": 10, "countryCode": "NOR", "playerName": "Martin Ødegaard"},
+  {"id": "NOR-11", "number": 11, "countryCode": "NOR", "playerName": "Sander Berge"},
+  {"id": "NOR-12", "number": 12, "countryCode": "NOR", "playerName": "Andreas Schjelderup"},
+  {"id": "NOR-13", "number": 13, "countryCode": "NOR", "playerName": "Jogadores Perfilados"},
+  {"id": "NOR-14", "number": 14, "countryCode": "NOR", "playerName": "Patrick Berg"},
+  {"id": "NOR-15", "number": 15, "countryCode": "NOR", "playerName": "Erling Haaland"},
+  {"id": "NOR-16", "number": 16, "countryCode": "NOR", "playerName": "Alexander Sørloth"},
+  {"id": "NOR-17", "number": 17, "countryCode": "NOR", "playerName": "Aron Dønnum"},
+  {"id": "NOR-18", "number": 18, "countryCode": "NOR", "playerName": "Jørgen Strand Larsen"},
+  {"id": "NOR-19", "number": 19, "countryCode": "NOR", "playerName": "Antonio Nusa"},
+  {"id": "NOR-20", "number": 20, "countryCode": "NOR", "playerName": "Oscar Bobb"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "NZL-1", "number": 1, "countryCode": "NZL", "playerName": "Escudo"},
+  {"id": "NZL-2", "number": 2, "countryCode": "NZL", "playerName": "Max Crocombe"},
+  {"id": "NZL-3", "number": 3, "countryCode": "NZL", "playerName": "Alex Paulsen"},
+  {"id": "NZL-4", "number": 4, "countryCode": "NZL", "playerName": "Michael Boxall"},
+  {"id": "NZL-5", "number": 5, "countryCode": "NZL", "playerName": "Liberato Cacace"},
+  {"id": "NZL-6", "number": 6, "countryCode": "NZL", "playerName": "Tim Payne"},
+  {"id": "NZL-7", "number": 7, "countryCode": "NZL", "playerName": "Tyler Bindon"},
+  {"id": "NZL-8", "number": 8, "countryCode": "NZL", "playerName": "Francis de Vries"},
+  {"id": "NZL-9", "number": 9, "countryCode": "NZL", "playerName": "Finn Surman"},
+  {"id": "NZL-10", "number": 10, "countryCode": "NZL", "playerName": "Joe Bell"},
+  {"id": "NZL-11", "number": 11, "countryCode": "NZL", "playerName": "Sarpreet Singh"},
+  {"id": "NZL-12", "number": 12, "countryCode": "NZL", "playerName": "Ryan Thomas"},
+  {"id": "NZL-13", "number": 13, "countryCode": "NZL", "playerName": "Jogadores Perfilados"},
+  {"id": "NZL-14", "number": 14, "countryCode": "NZL", "playerName": "Matthew Garbett"},
+  {"id": "NZL-15", "number": 15, "countryCode": "NZL", "playerName": "Marko Stamenić"},
+  {"id": "NZL-16", "number": 16, "countryCode": "NZL", "playerName": "Ben Old"},
+  {"id": "NZL-17", "number": 17, "countryCode": "NZL", "playerName": "Chris Wood"},
+  {"id": "NZL-18", "number": 18, "countryCode": "NZL", "playerName": "Elijah Just"},
+  {"id": "NZL-19", "number": 19, "countryCode": "NZL", "playerName": "Callum McCowatt"},
+  {"id": "NZL-20", "number": 20, "countryCode": "NZL", "playerName": "Kosta Barbarouses"}
+]

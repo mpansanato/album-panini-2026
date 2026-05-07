@@ -1,0 +1,22 @@
+[
+  {"id": "ARG-1", "number": 1, "countryCode": "ARG", "playerName": "Escudo"},
+  {"id": "ARG-2", "number": 2, "countryCode": "ARG", "playerName": "Emiliano Martínez"},
+  {"id": "ARG-3", "number": 3, "countryCode": "ARG", "playerName": "Nahuel Molina"},
+  {"id": "ARG-4", "number": 4, "countryCode": "ARG", "playerName": "Cristian Romero"},
+  {"id": "ARG-5", "number": 5, "countryCode": "ARG", "playerName": "Nicolás Otamendi"},
+  {"id": "ARG-6", "number": 6, "countryCode": "ARG", "playerName": "Nicolás Tagliafico"},
+  {"id": "ARG-7", "number": 7, "countryCode": "ARG", "playerName": "Leonardo Balerdi"},
+  {"id": "ARG-8", "number": 8, "countryCode": "ARG", "playerName": "Enzo Fernández"},
+  {"id": "ARG-9", "number": 9, "countryCode": "ARG", "playerName": "Alexis Mac Allister"},
+  {"id": "ARG-10", "number": 10, "countryCode": "ARG", "playerName": "Rodrigo De Paul"},
+  {"id": "ARG-11", "number": 11, "countryCode": "ARG", "playerName": "Exequiel Palacios"},
+  {"id": "ARG-12", "number": 12, "countryCode": "ARG", "playerName": "Leandro Paredes"},
+  {"id": "ARG-13", "number": 13, "countryCode": "ARG", "playerName": "Jogadores Perfilados"},
+  {"id": "ARG-14", "number": 14, "countryCode": "ARG", "playerName": "Nico Paz"},
+  {"id": "ARG-15", "number": 15, "countryCode": "ARG", "playerName": "Franco Mastantuono"},
+  {"id": "ARG-16", "number": 16, "countryCode": "ARG", "playerName": "Nico González"},
+  {"id": "ARG-17", "number": 17, "countryCode": "ARG", "playerName": "Lionel Messi"},
+  {"id": "ARG-18", "number": 18, "countryCode": "ARG", "playerName": "Lautaro Martínez"},
+  {"id": "ARG-19", "number": 19, "countryCode": "ARG", "playerName": "Julián Alvarez"},
+  {"id": "ARG-20", "number": 20, "countryCode": "ARG", "playerName": "Giuliano Simeone"}
+]

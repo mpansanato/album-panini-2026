@@ -1,0 +1,22 @@
+[
+  {"id": "ENG-1", "number": 1, "countryCode": "ENG", "playerName": "Escudo"},
+  {"id": "ENG-2", "number": 2, "countryCode": "ENG", "playerName": "Jordan Pickford"},
+  {"id": "ENG-3", "number": 3, "countryCode": "ENG", "playerName": "John Stones"},
+  {"id": "ENG-4", "number": 4, "countryCode": "ENG", "playerName": "Marc Guéhi"},
+  {"id": "ENG-5", "number": 5, "countryCode": "ENG", "playerName": "Ezri Konsa"},
+  {"id": "ENG-6", "number": 6, "countryCode": "ENG", "playerName": "Trent Alexander-Arnold"},
+  {"id": "ENG-7", "number": 7, "countryCode": "ENG", "playerName": "Reece James"},
+  {"id": "ENG-8", "number": 8, "countryCode": "ENG", "playerName": "Dan Burn"},
+  {"id": "ENG-9", "number": 9, "countryCode": "ENG", "playerName": "Jordan Henderson"},
+  {"id": "ENG-10", "number": 10, "countryCode": "ENG", "playerName": "Declan Rice"},
+  {"id": "ENG-11", "number": 11, "countryCode": "ENG", "playerName": "Jude Bellingham"},
+  {"id": "ENG-12", "number": 12, "countryCode": "ENG", "playerName": "Cole Palmer"},
+  {"id": "ENG-13", "number": 13, "countryCode": "ENG", "playerName": "Jogadores Perfilados"},
+  {"id": "ENG-14", "number": 14, "countryCode": "ENG", "playerName": "Morgan Rogers"},
+  {"id": "ENG-15", "number": 15, "countryCode": "ENG", "playerName": "Anthony Gordon"},
+  {"id": "ENG-16", "number": 16, "countryCode": "ENG", "playerName": "Phil Foden"},
+  {"id": "ENG-17", "number": 17, "countryCode": "ENG", "playerName": "Bukayo Saka"},
+  {"id": "ENG-18", "number": 18, "countryCode": "ENG", "playerName": "Harry Kane"},
+  {"id": "ENG-19", "number": 19, "countryCode": "ENG", "playerName": "Marcus Rashford"},
+  {"id": "ENG-20", "number": 20, "countryCode": "ENG", "playerName": "Ollie Watkins"}
+]

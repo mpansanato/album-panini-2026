@@ -1,0 +1,61 @@
+import type { Country } from '@/types';
+
+export const COUNTRIES: Country[] = [
+  { code: 'MEX', name: 'Mexico', namePT: 'México', flag: '🇲🇽' },
+  { code: 'RSA', name: 'South Africa', namePT: 'África do Sul', flag: '🇿🇦' },
+  { code: 'KOR', name: 'Korea Republic', namePT: 'Coreia do Sul', flag: '🇰🇷' },
+  { code: 'CZE', name: 'Czechia', namePT: 'República Checa', flag: '🇨🇿' },
+  { code: 'CAN', name: 'Canada', namePT: 'Canadá', flag: '🇨🇦' },
+  { code: 'BIH', name: 'Bosnia-Herzegovina', namePT: 'Bósnia e Herzegovina', flag: '🇧🇦' },
+  { code: 'QAT', name: 'Qatar', namePT: 'Catar', flag: '🇶🇦' },
+  { code: 'SUI', name: 'Switzerland', namePT: 'Suíça', flag: '🇨🇭' },
+  { code: 'BRA', name: 'Brazil', namePT: 'Brasil', flag: '🇧🇷' },
+  { code: 'MAR', name: 'Morocco', namePT: 'Marrocos', flag: '🇲🇦' },
+  { code: 'HAI', name: 'Haiti', namePT: 'Haiti', flag: '🇭🇹' },
+  { code: 'SCO', name: 'Scotland', namePT: 'Escócia', flag: '🏴󠁧󠁢󠁳󠁣󠁴󠁿' },
+  { code: 'USA', name: 'USA', namePT: 'Estados Unidos', flag: '🇺🇸' },
+  { code: 'PAR', name: 'Paraguay', namePT: 'Paraguai', flag: '🇵🇾' },
+  { code: 'AUS', name: 'Australia', namePT: 'Austrália', flag: '🇦🇺' },
+  { code: 'TUR', name: 'Türkiye', namePT: 'Turquia', flag: '🇹🇷' },
+  { code: 'GER', name: 'Germany', namePT: 'Alemanha', flag: '🇩🇪' },
+  { code: 'CUW', name: 'Curaçao', namePT: 'Curaçao', flag: '🇨🇼' },
+  { code: 'CIV', name: "Côte d'Ivoire", namePT: 'Costa do Marfim', flag: '🇨🇮' },
+  { code: 'ECU', name: 'Ecuador', namePT: 'Equador', flag: '🇪🇨' },
+  { code: 'NED', name: 'Netherlands', namePT: 'Holanda', flag: '🇳🇱' },
+  { code: 'JPN', name: 'Japan', namePT: 'Japão', flag: '🇯🇵' },
+  { code: 'SWE', name: 'Sweden', namePT: 'Suécia', flag: '🇸🇪' },
+  { code: 'TUN', name: 'Tunisia', namePT: 'Tunísia', flag: '🇹🇳' },
+  { code: 'BEL', name: 'Belgium', namePT: 'Bélgica', flag: '🇧🇪' },
+  { code: 'EGY', name: 'Egypt', namePT: 'Egito', flag: '🇪🇬' },
+  { code: 'IRN', name: 'IR Iran', namePT: 'Irã', flag: '🇮🇷' },
+  { code: 'NZL', name: 'New Zealand', namePT: 'Nova Zelândia', flag: '🇳🇿' },
+  { code: 'ESP', name: 'Spain', namePT: 'Espanha', flag: '🇪🇸' },
+  { code: 'CPV', name: 'Cabo Verde', namePT: 'Cabo Verde', flag: '🇨🇻' },
+  { code: 'KSA', name: 'Saudi Arabia', namePT: 'Arábia Saudita', flag: '🇸🇦' },
+  { code: 'URU', name: 'Uruguay', namePT: 'Uruguai', flag: '🇺🇾' },
+  { code: 'FRA', name: 'France', namePT: 'França', flag: '🇫🇷' },
+  { code: 'SEN', name: 'Senegal', namePT: 'Senegal', flag: '🇸🇳' },
+  { code: 'IRQ', name: 'Iraq', namePT: 'Iraque', flag: '🇮🇶' },
+  { code: 'NOR', name: 'Norway', namePT: 'Noruega', flag: '🇳🇴' },
+  { code: 'ARG', name: 'Argentina', namePT: 'Argentina', flag: '🇦🇷' },
+  { code: 'ALG', name: 'Algeria', namePT: 'Argélia', flag: '🇩🇿' },
+  { code: 'AUT', name: 'Austria', namePT: 'Áustria', flag: '🇦🇹' },
+  { code: 'JOR', name: 'Jordan', namePT: 'Jordânia', flag: '🇯🇴' },
+  { code: 'POR', name: 'Portugal', namePT: 'Portugal', flag: '🇵🇹' },
+  { code: 'COD', name: 'Congo DR', namePT: 'RD Congo', flag: '🇨🇩' },
+  { code: 'UZB', name: 'Uzbekistan', namePT: 'Uzbequistão', flag: '🇺🇿' },
+  { code: 'COL', name: 'Colombia', namePT: 'Colômbia', flag: '🇨🇴' },
+  { code: 'ENG', name: 'England', namePT: 'Inglaterra', flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿' },
+  { code: 'CRO', name: 'Croatia', namePT: 'Croácia', flag: '🇭🇷' },
+  { code: 'GHA', name: 'Ghana', namePT: 'Gana', flag: '🇬🇭' },
+  { code: 'PAN', name: 'Panama', namePT: 'Panamá', flag: '🇵🇦' },
+];
+
+export const EXTRAS: Country[] = [
+  { code: 'FWC', name: 'FIFA World Cup', namePT: 'Copa do Mundo', flag: '🏆' },
+  { code: 'CC', name: 'Coca-Cola', namePT: 'Coca-Cola', flag: '🥤' },
+];
+
+export const ALL_SECTIONS: Country[] = [...COUNTRIES, ...EXTRAS];
+
+export const COUNTRY_MAP = new Map(ALL_SECTIONS.map(c => [c.code, c]));

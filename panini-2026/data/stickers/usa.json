@@ -1,0 +1,22 @@
+[
+  {"id": "USA-1", "number": 1, "countryCode": "USA", "playerName": "Escudo"},
+  {"id": "USA-2", "number": 2, "countryCode": "USA", "playerName": "Matt Freese"},
+  {"id": "USA-3", "number": 3, "countryCode": "USA", "playerName": "Chris Richards"},
+  {"id": "USA-4", "number": 4, "countryCode": "USA", "playerName": "Tim Ream"},
+  {"id": "USA-5", "number": 5, "countryCode": "USA", "playerName": "Mark McKenzie"},
+  {"id": "USA-6", "number": 6, "countryCode": "USA", "playerName": "Alex Freeman"},
+  {"id": "USA-7", "number": 7, "countryCode": "USA", "playerName": "Antonee Robinson"},
+  {"id": "USA-8", "number": 8, "countryCode": "USA", "playerName": "Tyler Adams"},
+  {"id": "USA-9", "number": 9, "countryCode": "USA", "playerName": "Tanner Tessmann"},
+  {"id": "USA-10", "number": 10, "countryCode": "USA", "playerName": "Weston McKennie"},
+  {"id": "USA-11", "number": 11, "countryCode": "USA", "playerName": "Cristian Roldan"},
+  {"id": "USA-12", "number": 12, "countryCode": "USA", "playerName": "Timothy Weah"},
+  {"id": "USA-13", "number": 13, "countryCode": "USA", "playerName": "Jogadores Perfilados"},
+  {"id": "USA-14", "number": 14, "countryCode": "USA", "playerName": "Diego Luna"},
+  {"id": "USA-15", "number": 15, "countryCode": "USA", "playerName": "Malik Tillman"},
+  {"id": "USA-16", "number": 16, "countryCode": "USA", "playerName": "Christian Pulisic"},
+  {"id": "USA-17", "number": 17, "countryCode": "USA", "playerName": "Brenden Aaronson"},
+  {"id": "USA-18", "number": 18, "countryCode": "USA", "playerName": "Ricardo Pepi"},
+  {"id": "USA-19", "number": 19, "countryCode": "USA", "playerName": "Haji Wright"},
+  {"id": "USA-20", "number": 20, "countryCode": "USA", "playerName": "Folarin Balogun"}
+]

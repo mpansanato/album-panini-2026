@@ -1,0 +1,22 @@
+[
+  {"id": "SUI-1", "number": 1, "countryCode": "SUI", "playerName": "Escudo"},
+  {"id": "SUI-2", "number": 2, "countryCode": "SUI", "playerName": "Gregor Kobel"},
+  {"id": "SUI-3", "number": 3, "countryCode": "SUI", "playerName": "Yvon Mvogo"},
+  {"id": "SUI-4", "number": 4, "countryCode": "SUI", "playerName": "Manuel Akanji"},
+  {"id": "SUI-5", "number": 5, "countryCode": "SUI", "playerName": "Ricardo Rodríguez"},
+  {"id": "SUI-6", "number": 6, "countryCode": "SUI", "playerName": "Nico Elvedi"},
+  {"id": "SUI-7", "number": 7, "countryCode": "SUI", "playerName": "Aurèle Amenda"},
+  {"id": "SUI-8", "number": 8, "countryCode": "SUI", "playerName": "Silvan Widmer"},
+  {"id": "SUI-9", "number": 9, "countryCode": "SUI", "playerName": "Granit Xhaka"},
+  {"id": "SUI-10", "number": 10, "countryCode": "SUI", "playerName": "Denis Zakaria"},
+  {"id": "SUI-11", "number": 11, "countryCode": "SUI", "playerName": "Remo Freuler"},
+  {"id": "SUI-12", "number": 12, "countryCode": "SUI", "playerName": "Fabian Rieder"},
+  {"id": "SUI-13", "number": 13, "countryCode": "SUI", "playerName": "Jogadores Perfilados"},
+  {"id": "SUI-14", "number": 14, "countryCode": "SUI", "playerName": "Ardon Jashari"},
+  {"id": "SUI-15", "number": 15, "countryCode": "SUI", "playerName": "Johan Manzambi"},
+  {"id": "SUI-16", "number": 16, "countryCode": "SUI", "playerName": "Michel Aebischer"},
+  {"id": "SUI-17", "number": 17, "countryCode": "SUI", "playerName": "Breel Embolo"},
+  {"id": "SUI-18", "number": 18, "countryCode": "SUI", "playerName": "Rubén Vargas"},
+  {"id": "SUI-19", "number": 19, "countryCode": "SUI", "playerName": "Dan Ndoye"},
+  {"id": "SUI-20", "number": 20, "countryCode": "SUI", "playerName": "Zeki Amdouni"}
+]

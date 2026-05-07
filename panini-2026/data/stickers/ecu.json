@@ -1,0 +1,22 @@
+[
+  {"id": "ECU-1", "number": 1, "countryCode": "ECU", "playerName": "Escudo"},
+  {"id": "ECU-2", "number": 2, "countryCode": "ECU", "playerName": "Hernán Galíndez"},
+  {"id": "ECU-3", "number": 3, "countryCode": "ECU", "playerName": "Gonzalo Valle"},
+  {"id": "ECU-4", "number": 4, "countryCode": "ECU", "playerName": "Piero Hincapié"},
+  {"id": "ECU-5", "number": 5, "countryCode": "ECU", "playerName": "Pervis Estupiñán"},
+  {"id": "ECU-6", "number": 6, "countryCode": "ECU", "playerName": "Willian Pacho"},
+  {"id": "ECU-7", "number": 7, "countryCode": "ECU", "playerName": "Ángelo Preciado"},
+  {"id": "ECU-8", "number": 8, "countryCode": "ECU", "playerName": "Joel Ordóñez"},
+  {"id": "ECU-9", "number": 9, "countryCode": "ECU", "playerName": "Moisés Caicedo"},
+  {"id": "ECU-10", "number": 10, "countryCode": "ECU", "playerName": "Alan Franco"},
+  {"id": "ECU-11", "number": 11, "countryCode": "ECU", "playerName": "Kendry Páez"},
+  {"id": "ECU-12", "number": 12, "countryCode": "ECU", "playerName": "Pedro Vite"},
+  {"id": "ECU-13", "number": 13, "countryCode": "ECU", "playerName": "Jogadores Perfilados"},
+  {"id": "ECU-14", "number": 14, "countryCode": "ECU", "playerName": "John Yeboah"},
+  {"id": "ECU-15", "number": 15, "countryCode": "ECU", "playerName": "Leonardo Campana"},
+  {"id": "ECU-16", "number": 16, "countryCode": "ECU", "playerName": "Gonzalo Plata"},
+  {"id": "ECU-17", "number": 17, "countryCode": "ECU", "playerName": "Nilson Angulo"},
+  {"id": "ECU-18", "number": 18, "countryCode": "ECU", "playerName": "Alan Minda"},
+  {"id": "ECU-19", "number": 19, "countryCode": "ECU", "playerName": "Kevin Rodríguez"},
+  {"id": "ECU-20", "number": 20, "countryCode": "ECU", "playerName": "Enner Valencia"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "COL-1", "number": 1, "countryCode": "COL", "playerName": "Escudo"},
+  {"id": "COL-2", "number": 2, "countryCode": "COL", "playerName": "Camilo Vargas"},
+  {"id": "COL-3", "number": 3, "countryCode": "COL", "playerName": "David Ospina"},
+  {"id": "COL-4", "number": 4, "countryCode": "COL", "playerName": "Dávinson Sánchez"},
+  {"id": "COL-5", "number": 5, "countryCode": "COL", "playerName": "Yerry Mina"},
+  {"id": "COL-6", "number": 6, "countryCode": "COL", "playerName": "Daniel Muñoz"},
+  {"id": "COL-7", "number": 7, "countryCode": "COL", "playerName": "Johan Mojica"},
+  {"id": "COL-8", "number": 8, "countryCode": "COL", "playerName": "Jhon Lucumí"},
+  {"id": "COL-9", "number": 9, "countryCode": "COL", "playerName": "Santiago Arias"},
+  {"id": "COL-10", "number": 10, "countryCode": "COL", "playerName": "Jefferson Lerma"},
+  {"id": "COL-11", "number": 11, "countryCode": "COL", "playerName": "Kevin Castaño"},
+  {"id": "COL-12", "number": 12, "countryCode": "COL", "playerName": "Richard Ríos"},
+  {"id": "COL-13", "number": 13, "countryCode": "COL", "playerName": "Jogadores Perfilados"},
+  {"id": "COL-14", "number": 14, "countryCode": "COL", "playerName": "James Rodríguez"},
+  {"id": "COL-15", "number": 15, "countryCode": "COL", "playerName": "Juan Fernando Quintero"},
+  {"id": "COL-16", "number": 16, "countryCode": "COL", "playerName": "Jorge Carrascal"},
+  {"id": "COL-17", "number": 17, "countryCode": "COL", "playerName": "Jhon Arias"},
+  {"id": "COL-18", "number": 18, "countryCode": "COL", "playerName": "Jhon Córdoba"},
+  {"id": "COL-19", "number": 19, "countryCode": "COL", "playerName": "Luis Suárez"},
+  {"id": "COL-20", "number": 20, "countryCode": "COL", "playerName": "Luis Díaz"}
+]

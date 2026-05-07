@@ -1,0 +1,22 @@
+[
+  {"id": "JPN-1", "number": 1, "countryCode": "JPN", "playerName": "Escudo"},
+  {"id": "JPN-2", "number": 2, "countryCode": "JPN", "playerName": "Zion Suzuki"},
+  {"id": "JPN-3", "number": 3, "countryCode": "JPN", "playerName": "Henry Heroki Mochizuki"},
+  {"id": "JPN-4", "number": 4, "countryCode": "JPN", "playerName": "Ayumu Seko"},
+  {"id": "JPN-5", "number": 5, "countryCode": "JPN", "playerName": "Junnosuke Suzuki"},
+  {"id": "JPN-6", "number": 6, "countryCode": "JPN", "playerName": "Shogo Taniguchi"},
+  {"id": "JPN-7", "number": 7, "countryCode": "JPN", "playerName": "Tsuyoshi Watanabe"},
+  {"id": "JPN-8", "number": 8, "countryCode": "JPN", "playerName": "Kaishu Sano"},
+  {"id": "JPN-9", "number": 9, "countryCode": "JPN", "playerName": "Yuki Soma"},
+  {"id": "JPN-10", "number": 10, "countryCode": "JPN", "playerName": "Ao Tanaka"},
+  {"id": "JPN-11", "number": 11, "countryCode": "JPN", "playerName": "Daichi Kamada"},
+  {"id": "JPN-12", "number": 12, "countryCode": "JPN", "playerName": "Takefusa Kubo"},
+  {"id": "JPN-13", "number": 13, "countryCode": "JPN", "playerName": "Jogadores Perfilados"},
+  {"id": "JPN-14", "number": 14, "countryCode": "JPN", "playerName": "Ritsu Doan"},
+  {"id": "JPN-15", "number": 15, "countryCode": "JPN", "playerName": "Keito Nakamura"},
+  {"id": "JPN-16", "number": 16, "countryCode": "JPN", "playerName": "Takumi Minamino"},
+  {"id": "JPN-17", "number": 17, "countryCode": "JPN", "playerName": "Shuto Machino"},
+  {"id": "JPN-18", "number": 18, "countryCode": "JPN", "playerName": "Junya Ito"},
+  {"id": "JPN-19", "number": 19, "countryCode": "JPN", "playerName": "Koki Ogawa"},
+  {"id": "JPN-20", "number": 20, "countryCode": "JPN", "playerName": "Ayase Ueda"}
+]

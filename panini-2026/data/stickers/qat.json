@@ -1,0 +1,22 @@
+[
+  {"id": "QAT-1", "number": 1, "countryCode": "QAT", "playerName": "Escudo"},
+  {"id": "QAT-2", "number": 2, "countryCode": "QAT", "playerName": "Meshaal Barsham"},
+  {"id": "QAT-3", "number": 3, "countryCode": "QAT", "playerName": "Sultan Albrake"},
+  {"id": "QAT-4", "number": 4, "countryCode": "QAT", "playerName": "Lucas Mendes"},
+  {"id": "QAT-5", "number": 5, "countryCode": "QAT", "playerName": "Homam Ahmed"},
+  {"id": "QAT-6", "number": 6, "countryCode": "QAT", "playerName": "Boualem Khoukhi"},
+  {"id": "QAT-7", "number": 7, "countryCode": "QAT", "playerName": "Pedro Miguel"},
+  {"id": "QAT-8", "number": 8, "countryCode": "QAT", "playerName": "Tarek Salman"},
+  {"id": "QAT-9", "number": 9, "countryCode": "QAT", "playerName": "Mohammed Mannai"},
+  {"id": "QAT-10", "number": 10, "countryCode": "QAT", "playerName": "Karim Boudiaf"},
+  {"id": "QAT-11", "number": 11, "countryCode": "QAT", "playerName": "Assim Madibo"},
+  {"id": "QAT-12", "number": 12, "countryCode": "QAT", "playerName": "Hamed Fatehi"},
+  {"id": "QAT-13", "number": 13, "countryCode": "QAT", "playerName": "Jogadores Perfilados"},
+  {"id": "QAT-14", "number": 14, "countryCode": "QAT", "playerName": "Mohammed Waad"},
+  {"id": "QAT-15", "number": 15, "countryCode": "QAT", "playerName": "Abdulaziz Hatem"},
+  {"id": "QAT-16", "number": 16, "countryCode": "QAT", "playerName": "Hassan Al-Haydos"},
+  {"id": "QAT-17", "number": 17, "countryCode": "QAT", "playerName": "Edmílson Junior"},
+  {"id": "QAT-18", "number": 18, "countryCode": "QAT", "playerName": "Akram Hassan Afif"},
+  {"id": "QAT-19", "number": 19, "countryCode": "QAT", "playerName": "Ahmed Al-Ganehi"},
+  {"id": "QAT-20", "number": 20, "countryCode": "QAT", "playerName": "Almoez Ali"}
+]

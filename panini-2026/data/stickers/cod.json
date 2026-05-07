@@ -1,0 +1,22 @@
+[
+  {"id": "COD-1", "number": 1, "countryCode": "COD", "playerName": "Escudo"},
+  {"id": "COD-2", "number": 2, "countryCode": "COD", "playerName": "Lionel Mpasi"},
+  {"id": "COD-3", "number": 3, "countryCode": "COD", "playerName": "Aaron Wan-Bissaka"},
+  {"id": "COD-4", "number": 4, "countryCode": "COD", "playerName": "Axel Tuanzebe"},
+  {"id": "COD-5", "number": 5, "countryCode": "COD", "playerName": "Arthur Masuaku"},
+  {"id": "COD-6", "number": 6, "countryCode": "COD", "playerName": "Chancel Mbemba"},
+  {"id": "COD-7", "number": 7, "countryCode": "COD", "playerName": "Joris Kayembe"},
+  {"id": "COD-8", "number": 8, "countryCode": "COD", "playerName": "Charles Pickel"},
+  {"id": "COD-9", "number": 9, "countryCode": "COD", "playerName": "Ngal'ayel Mukau"},
+  {"id": "COD-10", "number": 10, "countryCode": "COD", "playerName": "Edo Kayembe"},
+  {"id": "COD-11", "number": 11, "countryCode": "COD", "playerName": "Samuel Moutoussamy"},
+  {"id": "COD-12", "number": 12, "countryCode": "COD", "playerName": "Noah Sadiki"},
+  {"id": "COD-13", "number": 13, "countryCode": "COD", "playerName": "Jogadores Perfilados"},
+  {"id": "COD-14", "number": 14, "countryCode": "COD", "playerName": "Théo Bongonda"},
+  {"id": "COD-15", "number": 15, "countryCode": "COD", "playerName": "Meschack Elia"},
+  {"id": "COD-16", "number": 16, "countryCode": "COD", "playerName": "Yoane Wissa"},
+  {"id": "COD-17", "number": 17, "countryCode": "COD", "playerName": "Brian Cipenga"},
+  {"id": "COD-18", "number": 18, "countryCode": "COD", "playerName": "Fiston Mayele"},
+  {"id": "COD-19", "number": 19, "countryCode": "COD", "playerName": "Cédric Bakambu"},
+  {"id": "COD-20", "number": 20, "countryCode": "COD", "playerName": "Nathanaël Mbuku"}
+]

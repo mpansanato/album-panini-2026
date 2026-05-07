@@ -1,0 +1,22 @@
+[
+  {"id": "SCO-1", "number": 1, "countryCode": "SCO", "playerName": "Escudo"},
+  {"id": "SCO-2", "number": 2, "countryCode": "SCO", "playerName": "Angus Gunn"},
+  {"id": "SCO-3", "number": 3, "countryCode": "SCO", "playerName": "Jack Hendry"},
+  {"id": "SCO-4", "number": 4, "countryCode": "SCO", "playerName": "Kieran Tierney"},
+  {"id": "SCO-5", "number": 5, "countryCode": "SCO", "playerName": "Aaron Hickey"},
+  {"id": "SCO-6", "number": 6, "countryCode": "SCO", "playerName": "Andrew Robertson"},
+  {"id": "SCO-7", "number": 7, "countryCode": "SCO", "playerName": "Scott McKenna"},
+  {"id": "SCO-8", "number": 8, "countryCode": "SCO", "playerName": "John Souttar"},
+  {"id": "SCO-9", "number": 9, "countryCode": "SCO", "playerName": "Anthony Ralston"},
+  {"id": "SCO-10", "number": 10, "countryCode": "SCO", "playerName": "Grant Hanley"},
+  {"id": "SCO-11", "number": 11, "countryCode": "SCO", "playerName": "Scott McTominay"},
+  {"id": "SCO-12", "number": 12, "countryCode": "SCO", "playerName": "Billy Gilmour"},
+  {"id": "SCO-13", "number": 13, "countryCode": "SCO", "playerName": "Jogadores Perfilados"},
+  {"id": "SCO-14", "number": 14, "countryCode": "SCO", "playerName": "Lewis Ferguson"},
+  {"id": "SCO-15", "number": 15, "countryCode": "SCO", "playerName": "Ryan Christie"},
+  {"id": "SCO-16", "number": 16, "countryCode": "SCO", "playerName": "Kenny McLean"},
+  {"id": "SCO-17", "number": 17, "countryCode": "SCO", "playerName": "John McGinn"},
+  {"id": "SCO-18", "number": 18, "countryCode": "SCO", "playerName": "Lyndon Dykes"},
+  {"id": "SCO-19", "number": 19, "countryCode": "SCO", "playerName": "Ché Adams"},
+  {"id": "SCO-20", "number": 20, "countryCode": "SCO", "playerName": "Ben Doak"}
+]

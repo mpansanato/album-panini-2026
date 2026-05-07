@@ -1,0 +1,22 @@
+[
+  {"id": "POR-1", "number": 1, "countryCode": "POR", "playerName": "Escudo"},
+  {"id": "POR-2", "number": 2, "countryCode": "POR", "playerName": "Diogo Costa"},
+  {"id": "POR-3", "number": 3, "countryCode": "POR", "playerName": "José Sá"},
+  {"id": "POR-4", "number": 4, "countryCode": "POR", "playerName": "Rúben Dias"},
+  {"id": "POR-5", "number": 5, "countryCode": "POR", "playerName": "João Cancelo"},
+  {"id": "POR-6", "number": 6, "countryCode": "POR", "playerName": "Diogo Dalot"},
+  {"id": "POR-7", "number": 7, "countryCode": "POR", "playerName": "Nuno Mendes"},
+  {"id": "POR-8", "number": 8, "countryCode": "POR", "playerName": "Gonçalo Inácio"},
+  {"id": "POR-9", "number": 9, "countryCode": "POR", "playerName": "Bernardo Silva"},
+  {"id": "POR-10", "number": 10, "countryCode": "POR", "playerName": "Bruno Fernandes"},
+  {"id": "POR-11", "number": 11, "countryCode": "POR", "playerName": "Rúben Neves"},
+  {"id": "POR-12", "number": 12, "countryCode": "POR", "playerName": "Vitinha"},
+  {"id": "POR-13", "number": 13, "countryCode": "POR", "playerName": "Jogadores Perfilados"},
+  {"id": "POR-14", "number": 14, "countryCode": "POR", "playerName": "João Neves"},
+  {"id": "POR-15", "number": 15, "countryCode": "POR", "playerName": "Cristiano Ronaldo"},
+  {"id": "POR-16", "number": 16, "countryCode": "POR", "playerName": "Francisco Trincão"},
+  {"id": "POR-17", "number": 17, "countryCode": "POR", "playerName": "João Félix"},
+  {"id": "POR-18", "number": 18, "countryCode": "POR", "playerName": "Gonçalo Ramos"},
+  {"id": "POR-19", "number": 19, "countryCode": "POR", "playerName": "Pedro Neto"},
+  {"id": "POR-20", "number": 20, "countryCode": "POR", "playerName": "Rafael Leão"}
+]

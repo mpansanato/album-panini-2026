@@ -1,0 +1,22 @@
+[
+  {"id": "ALG-1", "number": 1, "countryCode": "ALG", "playerName": "Escudo"},
+  {"id": "ALG-2", "number": 2, "countryCode": "ALG", "playerName": "Alexis Guendouz"},
+  {"id": "ALG-3", "number": 3, "countryCode": "ALG", "playerName": "Ramy Bensebaini"},
+  {"id": "ALG-4", "number": 4, "countryCode": "ALG", "playerName": "Youcef Atal"},
+  {"id": "ALG-5", "number": 5, "countryCode": "ALG", "playerName": "Rayan Aït-Nouri"},
+  {"id": "ALG-6", "number": 6, "countryCode": "ALG", "playerName": "Mohamed Amine Tougai"},
+  {"id": "ALG-7", "number": 7, "countryCode": "ALG", "playerName": "Aïssa Mandi"},
+  {"id": "ALG-8", "number": 8, "countryCode": "ALG", "playerName": "Ismaël Bennacer"},
+  {"id": "ALG-9", "number": 9, "countryCode": "ALG", "playerName": "Houssem Aouar"},
+  {"id": "ALG-10", "number": 10, "countryCode": "ALG", "playerName": "Hicham Boudaoui"},
+  {"id": "ALG-11", "number": 11, "countryCode": "ALG", "playerName": "Ramiz Zerrouki"},
+  {"id": "ALG-12", "number": 12, "countryCode": "ALG", "playerName": "Nabil Bentaleb"},
+  {"id": "ALG-13", "number": 13, "countryCode": "ALG", "playerName": "Jogadores Perfilados"},
+  {"id": "ALG-14", "number": 14, "countryCode": "ALG", "playerName": "Farès Chaïbi"},
+  {"id": "ALG-15", "number": 15, "countryCode": "ALG", "playerName": "Riyad Mahrez"},
+  {"id": "ALG-16", "number": 16, "countryCode": "ALG", "playerName": "Saïd Benrahma"},
+  {"id": "ALG-17", "number": 17, "countryCode": "ALG", "playerName": "Anis Hadj Moussa"},
+  {"id": "ALG-18", "number": 18, "countryCode": "ALG", "playerName": "Amine Gouiri"},
+  {"id": "ALG-19", "number": 19, "countryCode": "ALG", "playerName": "Baghdad Bounedjah"},
+  {"id": "ALG-20", "number": 20, "countryCode": "ALG", "playerName": "Mohammed Amoura"}
+]

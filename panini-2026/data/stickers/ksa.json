@@ -1,0 +1,22 @@
+[
+  {"id": "KSA-1", "number": 1, "countryCode": "KSA", "playerName": "Escudo"},
+  {"id": "KSA-2", "number": 2, "countryCode": "KSA", "playerName": "Nawaf Alaqidi"},
+  {"id": "KSA-3", "number": 3, "countryCode": "KSA", "playerName": "Abdulrahman Alsanbi"},
+  {"id": "KSA-4", "number": 4, "countryCode": "KSA", "playerName": "Saud Abdulhamid"},
+  {"id": "KSA-5", "number": 5, "countryCode": "KSA", "playerName": "Nawaf Buwashl"},
+  {"id": "KSA-6", "number": 6, "countryCode": "KSA", "playerName": "Jehad Thikri"},
+  {"id": "KSA-7", "number": 7, "countryCode": "KSA", "playerName": "Moteb Alharbi"},
+  {"id": "KSA-8", "number": 8, "countryCode": "KSA", "playerName": "Hassan Altambakti"},
+  {"id": "KSA-9", "number": 9, "countryCode": "KSA", "playerName": "Musab Aljuwayr"},
+  {"id": "KSA-10", "number": 10, "countryCode": "KSA", "playerName": "Ziyad Aljohani"},
+  {"id": "KSA-11", "number": 11, "countryCode": "KSA", "playerName": "Abdullah Alkhaibari"},
+  {"id": "KSA-12", "number": 12, "countryCode": "KSA", "playerName": "Nasser Aldawsari"},
+  {"id": "KSA-13", "number": 13, "countryCode": "KSA", "playerName": "Jogadores Perfilados"},
+  {"id": "KSA-14", "number": 14, "countryCode": "KSA", "playerName": "Saleh Abu Alshamat"},
+  {"id": "KSA-15", "number": 15, "countryCode": "KSA", "playerName": "Marwan Alsahafi"},
+  {"id": "KSA-16", "number": 16, "countryCode": "KSA", "playerName": "Salem Aldawsari"},
+  {"id": "KSA-17", "number": 17, "countryCode": "KSA", "playerName": "Abdulrahman Alobud"},
+  {"id": "KSA-18", "number": 18, "countryCode": "KSA", "playerName": "Feras Albrikan"},
+  {"id": "KSA-19", "number": 19, "countryCode": "KSA", "playerName": "Saleh Alshehri"},
+  {"id": "KSA-20", "number": 20, "countryCode": "KSA", "playerName": "Abdullah Alhamdan"}
+]

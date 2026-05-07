@@ -1,0 +1,22 @@
+[
+  {"id": "TUR-1", "number": 1, "countryCode": "TUR", "playerName": "Escudo"},
+  {"id": "TUR-2", "number": 2, "countryCode": "TUR", "playerName": "Uğurcan Çakır"},
+  {"id": "TUR-3", "number": 3, "countryCode": "TUR", "playerName": "Mert Müldür"},
+  {"id": "TUR-4", "number": 4, "countryCode": "TUR", "playerName": "Zeki Çelik"},
+  {"id": "TUR-5", "number": 5, "countryCode": "TUR", "playerName": "Abdülkerim Bardakcı"},
+  {"id": "TUR-6", "number": 6, "countryCode": "TUR", "playerName": "Çağlar Söyüncü"},
+  {"id": "TUR-7", "number": 7, "countryCode": "TUR", "playerName": "Merih Demiral"},
+  {"id": "TUR-8", "number": 8, "countryCode": "TUR", "playerName": "Ferdi Kadıoğlu"},
+  {"id": "TUR-9", "number": 9, "countryCode": "TUR", "playerName": "Kaan Ayhan"},
+  {"id": "TUR-10", "number": 10, "countryCode": "TUR", "playerName": "İsmail Yüksek"},
+  {"id": "TUR-11", "number": 11, "countryCode": "TUR", "playerName": "Hakan Çalhanoğlu"},
+  {"id": "TUR-12", "number": 12, "countryCode": "TUR", "playerName": "Orkun Kökçü"},
+  {"id": "TUR-13", "number": 13, "countryCode": "TUR", "playerName": "Jogadores Perfilados"},
+  {"id": "TUR-14", "number": 14, "countryCode": "TUR", "playerName": "Arda Güler"},
+  {"id": "TUR-15", "number": 15, "countryCode": "TUR", "playerName": "İrfan Can Kahveci"},
+  {"id": "TUR-16", "number": 16, "countryCode": "TUR", "playerName": "Yunus Akgün"},
+  {"id": "TUR-17", "number": 17, "countryCode": "TUR", "playerName": "Can Uzun"},
+  {"id": "TUR-18", "number": 18, "countryCode": "TUR", "playerName": "Barış Alper Yılmaz"},
+  {"id": "TUR-19", "number": 19, "countryCode": "TUR", "playerName": "Kerem Aktürkoğlu"},
+  {"id": "TUR-20", "number": 20, "countryCode": "TUR", "playerName": "Kenan Yıldız"}
+]

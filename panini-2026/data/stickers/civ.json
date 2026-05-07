@@ -1,0 +1,22 @@
+[
+  {"id": "CIV-1", "number": 1, "countryCode": "CIV", "playerName": "Escudo"},
+  {"id": "CIV-2", "number": 2, "countryCode": "CIV", "playerName": "Yahia Fofana"},
+  {"id": "CIV-3", "number": 3, "countryCode": "CIV", "playerName": "Ghislain Konan"},
+  {"id": "CIV-4", "number": 4, "countryCode": "CIV", "playerName": "Wilfried Singo"},
+  {"id": "CIV-5", "number": 5, "countryCode": "CIV", "playerName": "Odilon Kossounou"},
+  {"id": "CIV-6", "number": 6, "countryCode": "CIV", "playerName": "Evan Ndicka"},
+  {"id": "CIV-7", "number": 7, "countryCode": "CIV", "playerName": "Willy Boly"},
+  {"id": "CIV-8", "number": 8, "countryCode": "CIV", "playerName": "Emmanuel Agbadou"},
+  {"id": "CIV-9", "number": 9, "countryCode": "CIV", "playerName": "Ousmane Diomande"},
+  {"id": "CIV-10", "number": 10, "countryCode": "CIV", "playerName": "Franck Kessié"},
+  {"id": "CIV-11", "number": 11, "countryCode": "CIV", "playerName": "Seko Fofana"},
+  {"id": "CIV-12", "number": 12, "countryCode": "CIV", "playerName": "Ibrahim Sangaré"},
+  {"id": "CIV-13", "number": 13, "countryCode": "CIV", "playerName": "Jogadores Perfilados"},
+  {"id": "CIV-14", "number": 14, "countryCode": "CIV", "playerName": "Jean-Philippe Gbamin"},
+  {"id": "CIV-15", "number": 15, "countryCode": "CIV", "playerName": "Amad Diallo"},
+  {"id": "CIV-16", "number": 16, "countryCode": "CIV", "playerName": "Sébastien Haller"},
+  {"id": "CIV-17", "number": 17, "countryCode": "CIV", "playerName": "Simon Adingra"},
+  {"id": "CIV-18", "number": 18, "countryCode": "CIV", "playerName": "Yan Diomande"},
+  {"id": "CIV-19", "number": 19, "countryCode": "CIV", "playerName": "Evann Guessand"},
+  {"id": "CIV-20", "number": 20, "countryCode": "CIV", "playerName": "Oumar Diakité"}
+]

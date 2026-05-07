@@ -1,0 +1,22 @@
+[
+  {"id": "IRQ-1", "number": 1, "countryCode": "IRQ", "playerName": "Escudo"},
+  {"id": "IRQ-2", "number": 2, "countryCode": "IRQ", "playerName": "Jalal Hassan"},
+  {"id": "IRQ-3", "number": 3, "countryCode": "IRQ", "playerName": "Rebin Sulaka"},
+  {"id": "IRQ-4", "number": 4, "countryCode": "IRQ", "playerName": "Hussein Ali"},
+  {"id": "IRQ-5", "number": 5, "countryCode": "IRQ", "playerName": "Akam Hashem"},
+  {"id": "IRQ-6", "number": 6, "countryCode": "IRQ", "playerName": "Merchas Doski"},
+  {"id": "IRQ-7", "number": 7, "countryCode": "IRQ", "playerName": "Zaid Tahseen"},
+  {"id": "IRQ-8", "number": 8, "countryCode": "IRQ", "playerName": "Manaf Younis"},
+  {"id": "IRQ-9", "number": 9, "countryCode": "IRQ", "playerName": "Zidane Iqbal"},
+  {"id": "IRQ-10", "number": 10, "countryCode": "IRQ", "playerName": "Amir Al-Ammari"},
+  {"id": "IRQ-11", "number": 11, "countryCode": "IRQ", "playerName": "Ibrahim Bayesh"},
+  {"id": "IRQ-12", "number": 12, "countryCode": "IRQ", "playerName": "Ali Jasim"},
+  {"id": "IRQ-13", "number": 13, "countryCode": "IRQ", "playerName": "Jogadores Perfilados"},
+  {"id": "IRQ-14", "number": 14, "countryCode": "IRQ", "playerName": "Youssef Amyn"},
+  {"id": "IRQ-15", "number": 15, "countryCode": "IRQ", "playerName": "Aimar Sher"},
+  {"id": "IRQ-16", "number": 16, "countryCode": "IRQ", "playerName": "Marko Farji"},
+  {"id": "IRQ-17", "number": 17, "countryCode": "IRQ", "playerName": "Osama Rashid"},
+  {"id": "IRQ-18", "number": 18, "countryCode": "IRQ", "playerName": "Ali Al-Hamadi"},
+  {"id": "IRQ-19", "number": 19, "countryCode": "IRQ", "playerName": "Aymen Hussein"},
+  {"id": "IRQ-20", "number": 20, "countryCode": "IRQ", "playerName": "Mohanad Ali"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "SEN-1", "number": 1, "countryCode": "SEN", "playerName": "Escudo"},
+  {"id": "SEN-2", "number": 2, "countryCode": "SEN", "playerName": "Édouard Mendy"},
+  {"id": "SEN-3", "number": 3, "countryCode": "SEN", "playerName": "Yehvann Diouf"},
+  {"id": "SEN-4", "number": 4, "countryCode": "SEN", "playerName": "Moussa Niakhaté"},
+  {"id": "SEN-5", "number": 5, "countryCode": "SEN", "playerName": "Abdoulaye Seck"},
+  {"id": "SEN-6", "number": 6, "countryCode": "SEN", "playerName": "Ismail Jakobs"},
+  {"id": "SEN-7", "number": 7, "countryCode": "SEN", "playerName": "El Hadji Malick Diouf"},
+  {"id": "SEN-8", "number": 8, "countryCode": "SEN", "playerName": "Kalidou Koulibaly"},
+  {"id": "SEN-9", "number": 9, "countryCode": "SEN", "playerName": "Idrissa Gana Gueye"},
+  {"id": "SEN-10", "number": 10, "countryCode": "SEN", "playerName": "Pape Matar Sarr"},
+  {"id": "SEN-11", "number": 11, "countryCode": "SEN", "playerName": "Pape Gueye"},
+  {"id": "SEN-12", "number": 12, "countryCode": "SEN", "playerName": "Habib Diarra"},
+  {"id": "SEN-13", "number": 13, "countryCode": "SEN", "playerName": "Jogadores Perfilados"},
+  {"id": "SEN-14", "number": 14, "countryCode": "SEN", "playerName": "Lamine Camara"},
+  {"id": "SEN-15", "number": 15, "countryCode": "SEN", "playerName": "Sadio Mané"},
+  {"id": "SEN-16", "number": 16, "countryCode": "SEN", "playerName": "Ismaïla Sarr"},
+  {"id": "SEN-17", "number": 17, "countryCode": "SEN", "playerName": "Boulaye Dia"},
+  {"id": "SEN-18", "number": 18, "countryCode": "SEN", "playerName": "Iliman Ndiaye"},
+  {"id": "SEN-19", "number": 19, "countryCode": "SEN", "playerName": "Nicolas Jackson"},
+  {"id": "SEN-20", "number": 20, "countryCode": "SEN", "playerName": "Krépin Diatta"}
+]

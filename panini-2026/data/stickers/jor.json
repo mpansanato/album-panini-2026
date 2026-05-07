@@ -1,0 +1,22 @@
+[
+  {"id": "JOR-1", "number": 1, "countryCode": "JOR", "playerName": "Escudo"},
+  {"id": "JOR-2", "number": 2, "countryCode": "JOR", "playerName": "Yazeed Abulaila"},
+  {"id": "JOR-3", "number": 3, "countryCode": "JOR", "playerName": "Ihsan Haddad"},
+  {"id": "JOR-4", "number": 4, "countryCode": "JOR", "playerName": "Mohammad Abu Hashish"},
+  {"id": "JOR-5", "number": 5, "countryCode": "JOR", "playerName": "Yazan Al-Arab"},
+  {"id": "JOR-6", "number": 6, "countryCode": "JOR", "playerName": "Abdallah Nasib"},
+  {"id": "JOR-7", "number": 7, "countryCode": "JOR", "playerName": "Saleem Obaid"},
+  {"id": "JOR-8", "number": 8, "countryCode": "JOR", "playerName": "Mohammad Abualnadi"},
+  {"id": "JOR-9", "number": 9, "countryCode": "JOR", "playerName": "Ibrahim Saadeh"},
+  {"id": "JOR-10", "number": 10, "countryCode": "JOR", "playerName": "Nizar Al-Rashdan"},
+  {"id": "JOR-11", "number": 11, "countryCode": "JOR", "playerName": "Noor Al-Rawabdeh"},
+  {"id": "JOR-12", "number": 12, "countryCode": "JOR", "playerName": "Mohannad Abu Taha"},
+  {"id": "JOR-13", "number": 13, "countryCode": "JOR", "playerName": "Jogadores Perfilados"},
+  {"id": "JOR-14", "number": 14, "countryCode": "JOR", "playerName": "Amer Jamous"},
+  {"id": "JOR-15", "number": 15, "countryCode": "JOR", "playerName": "Mousa Al-Taamari"},
+  {"id": "JOR-16", "number": 16, "countryCode": "JOR", "playerName": "Yazan Al-Naimat"},
+  {"id": "JOR-17", "number": 17, "countryCode": "JOR", "playerName": "Mahmoud Al-Mardi"},
+  {"id": "JOR-18", "number": 18, "countryCode": "JOR", "playerName": "Ali Olwan"},
+  {"id": "JOR-19", "number": 19, "countryCode": "JOR", "playerName": "Mohammad Abu Zrayq"},
+  {"id": "JOR-20", "number": 20, "countryCode": "JOR", "playerName": "Ibrahim Sabra"}
+]

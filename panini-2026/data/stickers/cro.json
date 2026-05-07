@@ -1,0 +1,22 @@
+[
+  {"id": "CRO-1", "number": 1, "countryCode": "CRO", "playerName": "Escudo"},
+  {"id": "CRO-2", "number": 2, "countryCode": "CRO", "playerName": "Dominik Livaković"},
+  {"id": "CRO-3", "number": 3, "countryCode": "CRO", "playerName": "Duje Ćaleta-Car"},
+  {"id": "CRO-4", "number": 4, "countryCode": "CRO", "playerName": "Joško Gvardiol"},
+  {"id": "CRO-5", "number": 5, "countryCode": "CRO", "playerName": "Josip Stanišić"},
+  {"id": "CRO-6", "number": 6, "countryCode": "CRO", "playerName": "Luka Vušković"},
+  {"id": "CRO-7", "number": 7, "countryCode": "CRO", "playerName": "Josip Šutalo"},
+  {"id": "CRO-8", "number": 8, "countryCode": "CRO", "playerName": "Kristijan Jakić"},
+  {"id": "CRO-9", "number": 9, "countryCode": "CRO", "playerName": "Luka Modrić"},
+  {"id": "CRO-10", "number": 10, "countryCode": "CRO", "playerName": "Mateo Kovačić"},
+  {"id": "CRO-11", "number": 11, "countryCode": "CRO", "playerName": "Martin Baturina"},
+  {"id": "CRO-12", "number": 12, "countryCode": "CRO", "playerName": "Lovro Majer"},
+  {"id": "CRO-13", "number": 13, "countryCode": "CRO", "playerName": "Jogadores Perfilados"},
+  {"id": "CRO-14", "number": 14, "countryCode": "CRO", "playerName": "Mario Pašalić"},
+  {"id": "CRO-15", "number": 15, "countryCode": "CRO", "playerName": "Petar Sučić"},
+  {"id": "CRO-16", "number": 16, "countryCode": "CRO", "playerName": "Ivan Perišić"},
+  {"id": "CRO-17", "number": 17, "countryCode": "CRO", "playerName": "Marco Pašalić"},
+  {"id": "CRO-18", "number": 18, "countryCode": "CRO", "playerName": "Ante Budimir"},
+  {"id": "CRO-19", "number": 19, "countryCode": "CRO", "playerName": "Andrej Kramarić"},
+  {"id": "CRO-20", "number": 20, "countryCode": "CRO", "playerName": "Franjo Ivanović"}
+]

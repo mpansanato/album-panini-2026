@@ -1,0 +1,22 @@
+[
+  {"id": "MEX-1", "number": 1, "countryCode": "MEX", "playerName": "Escudo"},
+  {"id": "MEX-2", "number": 2, "countryCode": "MEX", "playerName": "Luis Malagón"},
+  {"id": "MEX-3", "number": 3, "countryCode": "MEX", "playerName": "Johan Vásquez"},
+  {"id": "MEX-4", "number": 4, "countryCode": "MEX", "playerName": "Jorge Sánchez"},
+  {"id": "MEX-5", "number": 5, "countryCode": "MEX", "playerName": "César Montes"},
+  {"id": "MEX-6", "number": 6, "countryCode": "MEX", "playerName": "Jesús Gallardo"},
+  {"id": "MEX-7", "number": 7, "countryCode": "MEX", "playerName": "Israel Reyes"},
+  {"id": "MEX-8", "number": 8, "countryCode": "MEX", "playerName": "Diego Lainez"},
+  {"id": "MEX-9", "number": 9, "countryCode": "MEX", "playerName": "Carlos Rodríguez"},
+  {"id": "MEX-10", "number": 10, "countryCode": "MEX", "playerName": "Edson Álvarez"},
+  {"id": "MEX-11", "number": 11, "countryCode": "MEX", "playerName": "Orbelín Pineda"},
+  {"id": "MEX-12", "number": 12, "countryCode": "MEX", "playerName": "Marcel Ruiz"},
+  {"id": "MEX-13", "number": 13, "countryCode": "MEX", "playerName": "Jogadores Perfilados"},
+  {"id": "MEX-14", "number": 14, "countryCode": "MEX", "playerName": "Érick Sánchez"},
+  {"id": "MEX-15", "number": 15, "countryCode": "MEX", "playerName": "Hirving Lozano"},
+  {"id": "MEX-16", "number": 16, "countryCode": "MEX", "playerName": "Santiago Giménez"},
+  {"id": "MEX-17", "number": 17, "countryCode": "MEX", "playerName": "Raúl Jiménez"},
+  {"id": "MEX-18", "number": 18, "countryCode": "MEX", "playerName": "Alexis Vega"},
+  {"id": "MEX-19", "number": 19, "countryCode": "MEX", "playerName": "Roberto Alvarado"},
+  {"id": "MEX-20", "number": 20, "countryCode": "MEX", "playerName": "César Huerta"}
+]

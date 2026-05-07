@@ -1,0 +1,22 @@
+[
+  {"id": "NED-1", "number": 1, "countryCode": "NED", "playerName": "Escudo"},
+  {"id": "NED-2", "number": 2, "countryCode": "NED", "playerName": "Bart Verbruggen"},
+  {"id": "NED-3", "number": 3, "countryCode": "NED", "playerName": "Virgil van Dijk"},
+  {"id": "NED-4", "number": 4, "countryCode": "NED", "playerName": "Micky van de Ven"},
+  {"id": "NED-5", "number": 5, "countryCode": "NED", "playerName": "Jurriën Timber"},
+  {"id": "NED-6", "number": 6, "countryCode": "NED", "playerName": "Denzel Dumfries"},
+  {"id": "NED-7", "number": 7, "countryCode": "NED", "playerName": "Nathan Aké"},
+  {"id": "NED-8", "number": 8, "countryCode": "NED", "playerName": "Jeremie Frimpong"},
+  {"id": "NED-9", "number": 9, "countryCode": "NED", "playerName": "Jan Paul van Hecke"},
+  {"id": "NED-10", "number": 10, "countryCode": "NED", "playerName": "Tijjani Reijnders"},
+  {"id": "NED-11", "number": 11, "countryCode": "NED", "playerName": "Ryan Gravenberch"},
+  {"id": "NED-12", "number": 12, "countryCode": "NED", "playerName": "Teun Koopmeiners"},
+  {"id": "NED-13", "number": 13, "countryCode": "NED", "playerName": "Jogadores Perfilados"},
+  {"id": "NED-14", "number": 14, "countryCode": "NED", "playerName": "Frenkie de Jong"},
+  {"id": "NED-15", "number": 15, "countryCode": "NED", "playerName": "Xavi Simons"},
+  {"id": "NED-16", "number": 16, "countryCode": "NED", "playerName": "Justin Kluivert"},
+  {"id": "NED-17", "number": 17, "countryCode": "NED", "playerName": "Memphis Depay"},
+  {"id": "NED-18", "number": 18, "countryCode": "NED", "playerName": "Donyell Malen"},
+  {"id": "NED-19", "number": 19, "countryCode": "NED", "playerName": "Wout Weghorst"},
+  {"id": "NED-20", "number": 20, "countryCode": "NED", "playerName": "Cody Gakpo"}
+]

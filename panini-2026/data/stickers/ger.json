@@ -1,0 +1,22 @@
+[
+  {"id": "GER-1", "number": 1, "countryCode": "GER", "playerName": "Escudo"},
+  {"id": "GER-2", "number": 2, "countryCode": "GER", "playerName": "Marc-André ter Stegen"},
+  {"id": "GER-3", "number": 3, "countryCode": "GER", "playerName": "Jonathan Tah"},
+  {"id": "GER-4", "number": 4, "countryCode": "GER", "playerName": "David Raum"},
+  {"id": "GER-5", "number": 5, "countryCode": "GER", "playerName": "Nico Schlotterbeck"},
+  {"id": "GER-6", "number": 6, "countryCode": "GER", "playerName": "Antonio Rüdiger"},
+  {"id": "GER-7", "number": 7, "countryCode": "GER", "playerName": "Waldemar Anton"},
+  {"id": "GER-8", "number": 8, "countryCode": "GER", "playerName": "Ridle Baku"},
+  {"id": "GER-9", "number": 9, "countryCode": "GER", "playerName": "Maximilian Mittelstädt"},
+  {"id": "GER-10", "number": 10, "countryCode": "GER", "playerName": "Joshua Kimmich"},
+  {"id": "GER-11", "number": 11, "countryCode": "GER", "playerName": "Florian Wirtz"},
+  {"id": "GER-12", "number": 12, "countryCode": "GER", "playerName": "Felix Nmecha"},
+  {"id": "GER-13", "number": 13, "countryCode": "GER", "playerName": "Jogadores Perfilados"},
+  {"id": "GER-14", "number": 14, "countryCode": "GER", "playerName": "Leon Goretzka"},
+  {"id": "GER-15", "number": 15, "countryCode": "GER", "playerName": "Jamal Musiala"},
+  {"id": "GER-16", "number": 16, "countryCode": "GER", "playerName": "Serge Gnabry"},
+  {"id": "GER-17", "number": 17, "countryCode": "GER", "playerName": "Kai Havertz"},
+  {"id": "GER-18", "number": 18, "countryCode": "GER", "playerName": "Leroy Sané"},
+  {"id": "GER-19", "number": 19, "countryCode": "GER", "playerName": "Karim Adeyemi"},
+  {"id": "GER-20", "number": 20, "countryCode": "GER", "playerName": "Nick Woltemade"}
+]

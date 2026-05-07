@@ -1,0 +1,22 @@
+[
+  {"id": "EGY-1", "number": 1, "countryCode": "EGY", "playerName": "Escudo"},
+  {"id": "EGY-2", "number": 2, "countryCode": "EGY", "playerName": "Mohamed Elshenawy"},
+  {"id": "EGY-3", "number": 3, "countryCode": "EGY", "playerName": "Mohamed Hany"},
+  {"id": "EGY-4", "number": 4, "countryCode": "EGY", "playerName": "Mohamed Hamdy"},
+  {"id": "EGY-5", "number": 5, "countryCode": "EGY", "playerName": "Yasser Ibrahim"},
+  {"id": "EGY-6", "number": 6, "countryCode": "EGY", "playerName": "Khaled Sobhi"},
+  {"id": "EGY-7", "number": 7, "countryCode": "EGY", "playerName": "Ramy Rabia"},
+  {"id": "EGY-8", "number": 8, "countryCode": "EGY", "playerName": "Hossam Abdelmaguid"},
+  {"id": "EGY-9", "number": 9, "countryCode": "EGY", "playerName": "Ahmed Fatouh"},
+  {"id": "EGY-10", "number": 10, "countryCode": "EGY", "playerName": "Marwan Attia"},
+  {"id": "EGY-11", "number": 11, "countryCode": "EGY", "playerName": "Zizo"},
+  {"id": "EGY-12", "number": 12, "countryCode": "EGY", "playerName": "Hamdy Fathy"},
+  {"id": "EGY-13", "number": 13, "countryCode": "EGY", "playerName": "Jogadores Perfilados"},
+  {"id": "EGY-14", "number": 14, "countryCode": "EGY", "playerName": "Mohanad Lasheen"},
+  {"id": "EGY-15", "number": 15, "countryCode": "EGY", "playerName": "Emam Ashour"},
+  {"id": "EGY-16", "number": 16, "countryCode": "EGY", "playerName": "Osama Faisal"},
+  {"id": "EGY-17", "number": 17, "countryCode": "EGY", "playerName": "Mohamed Salah"},
+  {"id": "EGY-18", "number": 18, "countryCode": "EGY", "playerName": "Mostafa Mohamed"},
+  {"id": "EGY-19", "number": 19, "countryCode": "EGY", "playerName": "Trezeguet"},
+  {"id": "EGY-20", "number": 20, "countryCode": "EGY", "playerName": "Omar Marmoush"}
+]

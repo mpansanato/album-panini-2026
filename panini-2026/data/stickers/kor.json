@@ -1,0 +1,22 @@
+[
+  {"id": "KOR-1", "number": 1, "countryCode": "KOR", "playerName": "Escudo"},
+  {"id": "KOR-2", "number": 2, "countryCode": "KOR", "playerName": "Hyeonwoo Jo"},
+  {"id": "KOR-3", "number": 3, "countryCode": "KOR", "playerName": "Seunggyu Kim"},
+  {"id": "KOR-4", "number": 4, "countryCode": "KOR", "playerName": "Minjae Kim"},
+  {"id": "KOR-5", "number": 5, "countryCode": "KOR", "playerName": "Yumin Cho"},
+  {"id": "KOR-6", "number": 6, "countryCode": "KOR", "playerName": "Youngwoo Seol"},
+  {"id": "KOR-7", "number": 7, "countryCode": "KOR", "playerName": "Hanbeom Lee"},
+  {"id": "KOR-8", "number": 8, "countryCode": "KOR", "playerName": "Taeseok Lee"},
+  {"id": "KOR-9", "number": 9, "countryCode": "KOR", "playerName": "Myungjae Lee"},
+  {"id": "KOR-10", "number": 10, "countryCode": "KOR", "playerName": "Jaesung Lee"},
+  {"id": "KOR-11", "number": 11, "countryCode": "KOR", "playerName": "Inbeom Hwang"},
+  {"id": "KOR-12", "number": 12, "countryCode": "KOR", "playerName": "Kangin Lee"},
+  {"id": "KOR-13", "number": 13, "countryCode": "KOR", "playerName": "Jogadores Perfilados"},
+  {"id": "KOR-14", "number": 14, "countryCode": "KOR", "playerName": "Seungho Paik"},
+  {"id": "KOR-15", "number": 15, "countryCode": "KOR", "playerName": "Jens Castrop"},
+  {"id": "KOR-16", "number": 16, "countryCode": "KOR", "playerName": "Donggyeong Lee"},
+  {"id": "KOR-17", "number": 17, "countryCode": "KOR", "playerName": "Guesung Cho"},
+  {"id": "KOR-18", "number": 18, "countryCode": "KOR", "playerName": "Heungmin Son"},
+  {"id": "KOR-19", "number": 19, "countryCode": "KOR", "playerName": "Heechan Hwang"},
+  {"id": "KOR-20", "number": 20, "countryCode": "KOR", "playerName": "Hyeongyu Oh"}
+]

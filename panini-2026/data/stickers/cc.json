@@ -1,0 +1,16 @@
+[
+  {"id": "CC-1", "number": 1, "countryCode": "CC", "playerName": "Lamine Yamal"},
+  {"id": "CC-2", "number": 2, "countryCode": "CC", "playerName": "Joshua Kimmich"},
+  {"id": "CC-3", "number": 3, "countryCode": "CC", "playerName": "Harry Kane"},
+  {"id": "CC-4", "number": 4, "countryCode": "CC", "playerName": "Santiago Giménez"},
+  {"id": "CC-5", "number": 5, "countryCode": "CC", "playerName": "Joško Gvardiol"},
+  {"id": "CC-6", "number": 6, "countryCode": "CC", "playerName": "Federico Valverde"},
+  {"id": "CC-7", "number": 7, "countryCode": "CC", "playerName": "Jefferson Lerma"},
+  {"id": "CC-8", "number": 8, "countryCode": "CC", "playerName": "Enner Valencia"},
+  {"id": "CC-9", "number": 9, "countryCode": "CC", "playerName": "Gabriel Magalhães"},
+  {"id": "CC-10", "number": 10, "countryCode": "CC", "playerName": "Virgil van Dijk"},
+  {"id": "CC-11", "number": 11, "countryCode": "CC", "playerName": "Alphonso Davies"},
+  {"id": "CC-12", "number": 12, "countryCode": "CC", "playerName": "Emiliano Martínez"},
+  {"id": "CC-13", "number": 13, "countryCode": "CC", "playerName": "Raúl Jiménez"},
+  {"id": "CC-14", "number": 14, "countryCode": "CC", "playerName": "Lautaro Martínez"}
+]

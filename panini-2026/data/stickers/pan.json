@@ -1,0 +1,22 @@
+[
+  {"id": "PAN-1", "number": 1, "countryCode": "PAN", "playerName": "Escudo"},
+  {"id": "PAN-2", "number": 2, "countryCode": "PAN", "playerName": "Orlando Mosquera"},
+  {"id": "PAN-3", "number": 3, "countryCode": "PAN", "playerName": "Luis Mejía"},
+  {"id": "PAN-4", "number": 4, "countryCode": "PAN", "playerName": "Fidel Escobar"},
+  {"id": "PAN-5", "number": 5, "countryCode": "PAN", "playerName": "Andrés Andrade"},
+  {"id": "PAN-6", "number": 6, "countryCode": "PAN", "playerName": "Michael Amir Murillo"},
+  {"id": "PAN-7", "number": 7, "countryCode": "PAN", "playerName": "Eric Davis"},
+  {"id": "PAN-8", "number": 8, "countryCode": "PAN", "playerName": "José Córdoba"},
+  {"id": "PAN-9", "number": 9, "countryCode": "PAN", "playerName": "César Blackman"},
+  {"id": "PAN-10", "number": 10, "countryCode": "PAN", "playerName": "Cristian Martínez"},
+  {"id": "PAN-11", "number": 11, "countryCode": "PAN", "playerName": "Aníbal Godoy"},
+  {"id": "PAN-12", "number": 12, "countryCode": "PAN", "playerName": "Adalberto Carrasquilla"},
+  {"id": "PAN-13", "number": 13, "countryCode": "PAN", "playerName": "Jogadores Perfilados"},
+  {"id": "PAN-14", "number": 14, "countryCode": "PAN", "playerName": "Édgar Bárcenas"},
+  {"id": "PAN-15", "number": 15, "countryCode": "PAN", "playerName": "Carlos Harvey"},
+  {"id": "PAN-16", "number": 16, "countryCode": "PAN", "playerName": "Ismael Díaz"},
+  {"id": "PAN-17", "number": 17, "countryCode": "PAN", "playerName": "José Fajardo"},
+  {"id": "PAN-18", "number": 18, "countryCode": "PAN", "playerName": "Cecilio Waterman"},
+  {"id": "PAN-19", "number": 19, "countryCode": "PAN", "playerName": "José Luis Rodríguez"},
+  {"id": "PAN-20", "number": 20, "countryCode": "PAN", "playerName": "Alberto Quintero"}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "PAR-1", "number": 1, "countryCode": "PAR", "playerName": "Escudo"},
+  {"id": "PAR-2", "number": 2, "countryCode": "PAR", "playerName": "Roberto Fernández"},
+  {"id": "PAR-3", "number": 3, "countryCode": "PAR", "playerName": "Orlando Gill"},
+  {"id": "PAR-4", "number": 4, "countryCode": "PAR", "playerName": "Gustavo Gómez"},
+  {"id": "PAR-5", "number": 5, "countryCode": "PAR", "playerName": "Fabián Balbuena"},
+  {"id": "PAR-6", "number": 6, "countryCode": "PAR", "playerName": "Juan José Cáceres"},
+  {"id": "PAR-7", "number": 7, "countryCode": "PAR", "playerName": "Omar Alderete"},
+  {"id": "PAR-8", "number": 8, "countryCode": "PAR", "playerName": "Júnior Alonso"},
+  {"id": "PAR-9", "number": 9, "countryCode": "PAR", "playerName": "Mathías Villasanti"},
+  {"id": "PAR-10", "number": 10, "countryCode": "PAR", "playerName": "Diego Gómez"},
+  {"id": "PAR-11", "number": 11, "countryCode": "PAR", "playerName": "Damián Bobadilla"},
+  {"id": "PAR-12", "number": 12, "countryCode": "PAR", "playerName": "Andrés Cubas"},
+  {"id": "PAR-13", "number": 13, "countryCode": "PAR", "playerName": "Jogadores Perfilados"},
+  {"id": "PAR-14", "number": 14, "countryCode": "PAR", "playerName": "Matías Galarza Fonda"},
+  {"id": "PAR-15", "number": 15, "countryCode": "PAR", "playerName": "Julio Enciso"},
+  {"id": "PAR-16", "number": 16, "countryCode": "PAR", "playerName": "Alejandro Romero Gamarra"},
+  {"id": "PAR-17", "number": 17, "countryCode": "PAR", "playerName": "Miguel Almirón"},
+  {"id": "PAR-18", "number": 18, "countryCode": "PAR", "playerName": "Ramón Sosa"},
+  {"id": "PAR-19", "number": 19, "countryCode": "PAR", "playerName": "Ángel Romero"},
+  {"id": "PAR-20", "number": 20, "countryCode": "PAR", "playerName": "Antonio Sanabria"}
+]

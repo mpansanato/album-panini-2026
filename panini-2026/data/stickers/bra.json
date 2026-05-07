@@ -1,0 +1,22 @@
+[
+  {"id": "BRA-1", "number": 1, "countryCode": "BRA", "playerName": "Escudo"},
+  {"id": "BRA-2", "number": 2, "countryCode": "BRA", "playerName": "Alisson"},
+  {"id": "BRA-3", "number": 3, "countryCode": "BRA", "playerName": "Bento"},
+  {"id": "BRA-4", "number": 4, "countryCode": "BRA", "playerName": "Marquinhos"},
+  {"id": "BRA-5", "number": 5, "countryCode": "BRA", "playerName": "Éder Militão"},
+  {"id": "BRA-6", "number": 6, "countryCode": "BRA", "playerName": "Gabriel Magalhães"},
+  {"id": "BRA-7", "number": 7, "countryCode": "BRA", "playerName": "Danilo"},
+  {"id": "BRA-8", "number": 8, "countryCode": "BRA", "playerName": "Wesley"},
+  {"id": "BRA-9", "number": 9, "countryCode": "BRA", "playerName": "Lucas Paquetá"},
+  {"id": "BRA-10", "number": 10, "countryCode": "BRA", "playerName": "Casemiro"},
+  {"id": "BRA-11", "number": 11, "countryCode": "BRA", "playerName": "Bruno Guimarães"},
+  {"id": "BRA-12", "number": 12, "countryCode": "BRA", "playerName": "Luiz Henrique"},
+  {"id": "BRA-13", "number": 13, "countryCode": "BRA", "playerName": "Jogadores Perfilados"},
+  {"id": "BRA-14", "number": 14, "countryCode": "BRA", "playerName": "Vinícius Júnior"},
+  {"id": "BRA-15", "number": 15, "countryCode": "BRA", "playerName": "Rodrygo"},
+  {"id": "BRA-16", "number": 16, "countryCode": "BRA", "playerName": "João Pedro"},
+  {"id": "BRA-17", "number": 17, "countryCode": "BRA", "playerName": "Matheus Cunha"},
+  {"id": "BRA-18", "number": 18, "countryCode": "BRA", "playerName": "Gabriel Martinelli"},
+  {"id": "BRA-19", "number": 19, "countryCode": "BRA", "playerName": "Raphinha"},
+  {"id": "BRA-20", "number": 20, "countryCode": "BRA", "playerName": "Estêvão"}
+]

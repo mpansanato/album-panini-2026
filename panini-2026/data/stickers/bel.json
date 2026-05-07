@@ -1,0 +1,22 @@
+[
+  {"id": "BEL-1", "number": 1, "countryCode": "BEL", "playerName": "Escudo"},
+  {"id": "BEL-2", "number": 2, "countryCode": "BEL", "playerName": "Thibaut Courtois"},
+  {"id": "BEL-3", "number": 3, "countryCode": "BEL", "playerName": "Arthur Theate"},
+  {"id": "BEL-4", "number": 4, "countryCode": "BEL", "playerName": "Timothy Castagne"},
+  {"id": "BEL-5", "number": 5, "countryCode": "BEL", "playerName": "Zeno Debast"},
+  {"id": "BEL-6", "number": 6, "countryCode": "BEL", "playerName": "Brandon Mechele"},
+  {"id": "BEL-7", "number": 7, "countryCode": "BEL", "playerName": "Maxim De Cuyper"},
+  {"id": "BEL-8", "number": 8, "countryCode": "BEL", "playerName": "Thomas Meunier"},
+  {"id": "BEL-9", "number": 9, "countryCode": "BEL", "playerName": "Youri Tielemans"},
+  {"id": "BEL-10", "number": 10, "countryCode": "BEL", "playerName": "Amadou Onana"},
+  {"id": "BEL-11", "number": 11, "countryCode": "BEL", "playerName": "Nicolas Raskin"},
+  {"id": "BEL-12", "number": 12, "countryCode": "BEL", "playerName": "Alexis Saelemaekers"},
+  {"id": "BEL-13", "number": 13, "countryCode": "BEL", "playerName": "Jogadores Perfilados"},
+  {"id": "BEL-14", "number": 14, "countryCode": "BEL", "playerName": "Hans Vanaken"},
+  {"id": "BEL-15", "number": 15, "countryCode": "BEL", "playerName": "Kevin De Bruyne"},
+  {"id": "BEL-16", "number": 16, "countryCode": "BEL", "playerName": "Jérémy Doku"},
+  {"id": "BEL-17", "number": 17, "countryCode": "BEL", "playerName": "Charles De Ketelaere"},
+  {"id": "BEL-18", "number": 18, "countryCode": "BEL", "playerName": "Leandro Trossard"},
+  {"id": "BEL-19", "number": 19, "countryCode": "BEL", "playerName": "Loïs Openda"},
+  {"id": "BEL-20", "number": 20, "countryCode": "BEL", "playerName": "Romelu Lukaku"}
+]

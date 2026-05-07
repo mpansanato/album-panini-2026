@@ -1,0 +1,22 @@
+[
+  {"id": "BIH-1", "number": 1, "countryCode": "BIH", "playerName": "Escudo"},
+  {"id": "BIH-2", "number": 2, "countryCode": "BIH", "playerName": "Nikola Vasilj"},
+  {"id": "BIH-3", "number": 3, "countryCode": "BIH", "playerName": "Amar Dedić"},
+  {"id": "BIH-4", "number": 4, "countryCode": "BIH", "playerName": "Sead Kolašinac"},
+  {"id": "BIH-5", "number": 5, "countryCode": "BIH", "playerName": "Tarik Muharemović"},
+  {"id": "BIH-6", "number": 6, "countryCode": "BIH", "playerName": "Nihad Mujakić"},
+  {"id": "BIH-7", "number": 7, "countryCode": "BIH", "playerName": "Nikola Katić"},
+  {"id": "BIH-8", "number": 8, "countryCode": "BIH", "playerName": "Amir Hadžiahmetović"},
+  {"id": "BIH-9", "number": 9, "countryCode": "BIH", "playerName": "Benjamin Tahirović"},
+  {"id": "BIH-10", "number": 10, "countryCode": "BIH", "playerName": "Armin Gigović"},
+  {"id": "BIH-11", "number": 11, "countryCode": "BIH", "playerName": "Ivan Šunjić"},
+  {"id": "BIH-12", "number": 12, "countryCode": "BIH", "playerName": "Ivan Bašić"},
+  {"id": "BIH-13", "number": 13, "countryCode": "BIH", "playerName": "Jogadores Perfilados"},
+  {"id": "BIH-14", "number": 14, "countryCode": "BIH", "playerName": "Dženis Burnić"},
+  {"id": "BIH-15", "number": 15, "countryCode": "BIH", "playerName": "Esmir Bajraktarević"},
+  {"id": "BIH-16", "number": 16, "countryCode": "BIH", "playerName": "Amar Memić"},
+  {"id": "BIH-17", "number": 17, "countryCode": "BIH", "playerName": "Ermedin Demirović"},
+  {"id": "BIH-18", "number": 18, "countryCode": "BIH", "playerName": "Edin Džeko"},
+  {"id": "BIH-19", "number": 19, "countryCode": "BIH", "playerName": "Samed Baždar"},
+  {"id": "BIH-20", "number": 20, "countryCode": "BIH", "playerName": "Haris Tabaković"}
+]
